@@ -1,0 +1,118 @@
+{
+  "content": [
+    [
+      "Nhấp chuột phải vào GhiChu.txt, chọn Rename, nhập GhiChuQuanTrong.txt rồi nhấn Enter.",
+      "Trong thư mục thực hành, nhấp chuột phải vào vùng trống, chọn New → Folder và đặt tên thư mục là TaiLieu.",
+      "Chọn GhiChuQuanTrong.txt, nhấn Ctrl + C, mở thư mục TaiLieu rồi nhấn Ctrl + V. Tệp gốc vẫn ở vị trí cũ.",
+      "Chọn DiChuyen.txt, nhấn Ctrl + X, mở thư mục TaiLieu rồi nhấn Ctrl + V. Tệp chỉ còn ở vị trí mới."
+    ],
+    [
+      "Tra cứu từ khóa nâng cao trên Google Scholar (\"data protection\" AND \"e-commerce\" AND \"Vietnam\") giúp lọc ra các bài báo quốc tế uy tín.",
+      "Tra cứu trên CSDL Thư viện trường / Tạp chí chuyên ngành giúp tiếp cận các phân tích cập nhật nhất về Nghị định 13/2023/NĐ-CP.",
+      "Cục Cạnh tranh và Bảo vệ người tiêu dùng (2023) Báo cáo thường niên về công tác bảo vệ quyền lợi người tiêu dùng trong hoạt động thương mại điện tử, Bộ Công Thương Việt Nam. Available at: [https://vcca.gov.vn](https://vcca.gov.vn) (Accessed: 15 October 2026).",
+      "Do, T.T. (2023) 'Một số điểm mới của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và tác động đối với doanh nghiệp thương mại điện tử', Tạp chí Nghề Luật, (5), pp. 42-48.",
+      "Luu, H.P. (2020) Pháp luật về thương mại điện tử tại Việt Nam: Lý luận và thực tiễn, Hà Nội: Nhà xuất bản Tư Pháp.",
+      "Nguyen, T.H. (2023) 'Hoàn thiện pháp luật bảo vệ dữ liệu cá nhân trong giao dịch thương mại điện tử ở Việt Nam hiện nay', Tạp chí Dân chủ và Pháp luật, 378(9), pp. 15-22.",
+      "Pham, K.D. (2021) 'Consumer privacy protection in Vietnamese e-commerce law: A critical appraisal', Asian Journal of Law and Society, 8(2), pp. 310-332.",
+      "Tran, V.N. (2022) 'Trách nhiệm pháp lý của sàn giao dịch thương mại điện tử trong việc bảo mật thông tin khách hàng', Tạp chí Luật học, (8), pp. 55-63.",
+      "UNCTAD (2022) Data Protection and Privacy Legislation Worldwide, United Nations Conference on Trade and Development. Available at: [https://unctad.org](https://unctad.org) (Accessed: 12 October 2026).",
+      "Vo, T.N. and Le, M.C. (2022) 'Bảo vệ dữ liệu cá nhân theo GDPR của Liên minh Châu Âu và bài học kinh nghiệm cho pháp luật Việt Nam', Tạp chí Khoa học Pháp lý Việt Nam, 151(3), pp. 28-39.",
+      "Voigt, P. and von dem Bussche, A. (2017) The EU General Data Protection Regulation (GDPR): A Practical Guide, 1st edn. Cham: Springer International Publishing.",
+      "World Bank (2021) Vietnam Digital Economy Report: Towards Safe and Secure Data Ecosystems, Washington, D.C.: World Bank Group."
+    ],
+    [
+      "Hãy tóm tắt tài liệu học thuật dưới đây thành 3–5 gạch đầu dòng ngắn gọn. Tập trung vào mục tiêu nghiên cứu, kết quả nổi bật và kết luận chính.",
+      "Mục tiêu & Câu hỏi nghiên cứu: Vấn đề chính tác giả giải quyết là gì? Phương pháp luận: Mẫu nghiên cứu, công cụ hoặc cách tiếp cận thu thập/xử lý dữ liệu. Kết quả cốt lõi: 3–4 phát hiện định lượng hoặc định tính quan trọng nhất (kèm số liệu nổi bật nếu có) Ý nghĩa & Đóng góp: Đóng góp của bài viết đối với lý thuyết hoặc thực tiễn. Hạn chế: Những điểm hạn chế mà nghiên cứu tự chỉ ra.",
+      "Tóm tắt tài liệu dựa 100% vào dữ kiện gốc, không suy diễn; nếu thiếu thông tin hãy ghi \"Không đề cập\".",
+      "Hãy giải thích khái niệm [TÊN KHÁI NIỆM] bằng ngôn ngữ đơn giản, dễ hiểu cho người mới bắt đầu. Sử dụng một ví dụ thực tế hoặc một phép so sánh đời thường để minh họa.",
+      "Bạn là một giảng viên có khả năng diễn đạt các vấn đề phức tạp thành nội dung dễ hiểu. Hãy giải thích khái niệm [TÊN KHÁI NIỆM] theo dàn ý sau: Định nghĩa ngắn gọn: Bản chất khái niệm trong 1–2 câu (không dùng biệt ngữ). Phép so sánh trực quan (Analogy): Dùng một hình ảnh hoặc tình huống đời sống tương đồng để mô tả cách thức hoạt động. Cơ chế cốt lõi: Phân tích 3 yếu tố hoặc bước vận hành quan trọng nhất cấu thành khái niệm. Trường hợp ứng dụng: Một ví dụ thực tế cho thấy khái niệm này được áp dụng như thế nào trong đời sống hoặc công việc.",
+      "Bốn mẹo viết câu lệnh",
+      "Dùng nhãn phân đoạn: Tách rõ [VAI TRÒ], [BỐI CẢNH], [ĐẦU RA] để AI không sót lệnh.",
+      "Chặn ảo giác: Thêm câu: \"Nếu thiếu dữ liệu, ghi rõ 'Không có thông tin', không tự suy diễn\".",
+      "Ép định dạng cứng: Yêu cầu trả lời dạng bảng, JSON hoặc gạch đầu dòng có số lượng cụ thể.",
+      "Tối ưu qua hội thoại: Ra lệnh khung trước $\\rightarrow$ thấy lệch thì nắn chỉnh tiếp ở lượt chat sau, không cần viết quá dài ở câu đầu."
+    ],
+    [
+      "Trong dự án này, tôi đảm nhận vai trò Điều phối tiến độ, Quản lý tài nguyên lưu trữ và Biên tập nội dung chính. Cụ thể, các mục tiêu cá nhân tôi đặt ra và trực tiếp thực hiện bao gồm:",
+      "Thiết lập không gian làm việc số chuẩn hóa trên 04 nền tảng hợp tác trực tuyến ngay trong ngày đầu tiên khởi động dự án.",
+      "Trực tiếp lên khung sườn, soạn thảo nội dung chi tiết cho các tài liệu trọng tâm và rà soát chéo sản phẩm của các thành viên khác.",
+      "Quản trị hệ thống thư mục lưu trữ dùng chung, đảm bảo mọi tệp tin đều được đặt tên đúng quy tắc, phân quyền hợp lý và không xảy ra tình trạng mất mát hoặc xung đột dữ liệu."
+    ],
+    [
+      "Prompt: \"Đóng vai giảng viên Luật Dân sự Việt Nam, hãy tóm tắt sự khác biệt cốt lõi giữa Cầm cố tài sản, Thế chấp tài sản và Cầm giữ tài sản theo Bộ luật Dân sự 2015. Trình bày dưới dạng bảng so sánh theo 4 tiêu chí: (1) Căn cứ phát sinh, (2) Việc giao tài sản, (3) Quyền xử lý tài sản, (4) Ví dụ thực tế. Yêu cầu ngôn ngữ cực kỳ ngắn gọn, dưới 150 từ để đưa vào Infographic.\"",
+      "Lựa chọn: Chọn kết quả của Google Gemini làm khung nội dung chính vì độ chuẩn xác về thuật ngữ pháp lý và cấu trúc gọn gàng.",
+      "Biên tập thủ công: Thay thế các cụm từ hàn lâm bằng ngôn ngữ trực quan hơn cho Infographic (ví dụ: sửa \"chuyển giao quyền chiếm hữu trực tiếp\" thành \"Bắt buộc giao tài sản\" đối với cầm cố; \"Không giao tài sản (chỉ giao giấy tờ)\" đối với thế chấp; và bổ sung số hiệu điều luật Điều 309, Điều 317, Điều 346 BLDS 2015 để tăng tính học thuật)",
+      "Phiên bản hoàn thiện cuối cùng (Final): Tự thiết kế thêm thanh tiêu đề phụ chứa căn cứ pháp lý (BLDS 2015), vẽ bổ sung các biểu tượng (icon) dấu tích xanh/dấu chéo đỏ để tăng khả năng quét mắt nhanh, cân chỉnh lại khoảng trắng (White space) và tỷ lệ tương phản màu (Xanh navy – Vàng hổ phách – Trắng kem)."
+    ],
+    [
+      "Tư duy trước, câu lệnh sau: Luôn tự phác thảo dàn ý và xác định mục tiêu học tập của bản thân trước khi mở công cụ AI; không bao giờ bắt đầu bài làm bằng một trang giấy trắng giao phó cho AI.",
+      "Không tin tưởng mù quáng (Zero-Trust Verification): Xem mọi đầu ra của AI là bản nháp giả định; luôn đối chiếu ít nhất 100% các trích dẫn luật, số liệu thống kê và khái niệm chuyên ngành với giáo trình hoặc nguồn hàn lâm chính thống.",
+      "Giữ quyền biên tập cuối cùng: Không sao chép - dán (copy-paste) nguyên văn; mọi câu chữ đưa vào sản phẩm học thuật phải được viết lại theo văn phong, lập luận và sự thấu hiểu của chính mình.",
+      "Minh bạch tuyệt đối: Luôn khai báo rõ công cụ AI đã dùng, mục đích sử dụng và lưu trữ nhật ký prompt như một phần của hồ sơ học tập.",
+      "Bảo vệ dữ liệu và bản quyền: Tuyệt đối không đưa đề thi, tài liệu nội bộ của nhà trường, dữ liệu cá nhân hay bài nghiên cứu chưa công bố của người khác vào các công cụ AI mở.",
+      "Dùng AI để mở rộng năng lực, không thay thế nỗ lực: Chỉ sử dụng AI cho các khâu hỗ trợ (gợi ý phản biện, kiểm tra lỗi, trực quan hóa ý tưởng) và kiên quyết nói không với AI trong các bài kiểm tra đánh giá năng lực cá nhân."
+    ]
+  ],
+  "rows": [
+    [
+      "Nguyen, T.H. (2023)",
+      "Bài báo khoa học (Tạp chí phản biện)",
+      "Tác giả: Tiến sĩ Luật học; NXB: Tạp chí Dân chủ & Pháp luật; PPNC: Phân tích quy phạm; Trích dẫn: Cao; Tính cập nhật: Mới (2023).",
+      "A (Rất cao)"
+    ],
+    [
+      "Vo, T.N. & Le, M.C. (2022)",
+      "Bài báo khoa học (Tạp chí phản biện)",
+      "Tác giả: Giảng viên ĐH Luật TP.HCM; NXB: Tạp chí Khoa học Pháp lý Việt Nam; PPNC: So sánh luật học (GDPR vs VN); Trích dẫn: Cao; Tính cập nhật: Cập nhật tốt.",
+      "A (Rất cao)"
+    ],
+    [
+      "Voigt, P. & von dem Bussche, A. (2017)",
+      "Sách chuyên khảo quốc tế",
+      "Tác giả: Chuyên gia pháp lý quốc tế; NXB: Springer; PPNC: Tổng hợp hệ thống chuẩn mực GDPR; Trích dẫn: Rất cao (>3000 citations); Tính cập nhật: Chuẩn mực nền tảng.",
+      "A (Rất cao)"
+    ],
+    [
+      "Pham, K.D. (2021)",
+      "Bài báo khoa học (Tạp chí quốc tế)",
+      "Tác giả: Nghiên cứu sinh Luật; NXB: Asian Journal of Law and Society (Cambridge Core); PPNC: Định tính & Khảo sát thực tiễn; Trích dẫn: Cao; Tính cập nhật: Cập nhật tốt.",
+      "A (Rất cao)"
+    ],
+    [
+      "Tran, V.N. (2022)",
+      "Bài báo khoa học (Tạp chí phản biện)",
+      "Tác giả: PGS.TS Luật Kinh tế; NXB: Tạp chí Luật học (ĐH Luật Hà Nội); PPNC: Phân tích thực tiễn tranh chấp TMĐT; Trích dẫn: Trung bình - Cao; Tính cập nhật: Tốt.",
+      "A (Rất cao)"
+    ],
+    [
+      "Do, T.T. (2023)",
+      "Bài báo khoa học (Tạp chí phản biện)",
+      "Tác giả: Thạc sĩ Luật Kinh tế; NXB: Tạp chí Nghề Luật; PPNC: Rà soát Nghị định 13/2023/NĐ-CP; Trích dẫn: Trung bình; Tính cập nhật: Rất mới.",
+      "B (Cao)"
+    ],
+    [
+      "Luu, H.P. (2020)",
+      "Sách chuyên khảo",
+      "Tác giả: Chuyên gia Luật TMĐT; NXB: NXB Tư Pháp; PPNC: Lý luận & Bình luận án; Trích dẫn: Cao trong nước; Tính cập nhật: Trung bình.",
+      "B (Cao)"
+    ],
+    [
+      "World Bank (2021)",
+      "Báo cáo cơ sở dữ liệu mở",
+      "Tác giả: Nhóm chuyên gia WB; NXB: World Bank Open Knowledge Repository; PPNC: Thống kê kinh tế & định tính chính sách; Trích dẫn: Rất cao; Tính cập nhật: Phù hợp.",
+      "B (Cao)"
+    ],
+    [
+      "UNCTAD (2022)",
+      "Báo cáo cơ sở dữ liệu mở",
+      "Tác giả: Tổ chức Liên Hợp Quốc; NXB: UNCTAD; PPNC: Tổng hợp dữ liệu toàn cầu; Trích dẫn: Rất cao; Tính cập nhật: Mới.",
+      "B (Cao)"
+    ],
+    [
+      "Cục Cạnh tranh & Bảo vệ người tiêu dùng (2023)",
+      "Cổng thông tin mở (Website Bộ Công Thương)",
+      "Tác giả: Cơ quan quản lý nhà nước; NXB: Bộ Công Thương Việt Nam; PPNC: Thống kê hành chính & Báo cáo thực thi; Trích dẫn: Phổ biến; Tính cập nhật: Rất mới.",
+      "C (Trung bình-khá)"
+    ]
+  ]
+}
