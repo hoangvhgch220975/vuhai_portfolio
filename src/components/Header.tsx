@@ -3,7 +3,12 @@ export function Header() {
   return (
     <header>
       <Link className="logo" to="/">
-        <span aria-hidden="true">VH</span>
+        <img
+          src="/vnu-ul-green.png"
+          width="44"
+          height="44"
+          alt="Trường Đại học Luật, ĐHQGHN"
+        />
         Portfolio
       </Link>
       <nav>

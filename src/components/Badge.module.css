@@ -153,3 +153,12 @@
     padding-top: 10px;
   }
 }
+
+.top i {
+  display: block;
+  width: 30px;
+  height: 30px;
+  background: white url(/vnu-ul-green.png) center/90% no-repeat;
+  border-radius: 50%;
+  margin-block: -7px;
+}

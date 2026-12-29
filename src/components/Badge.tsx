@@ -14,7 +14,7 @@ export function Badge() {
     >
       <div className={styles.card}>
         <div className={styles.top}>
-          V V H <span>VNU − UL</span>
+          <i aria-hidden="true" /> <span>VNU − UL</span>
         </div>
         <img src="/avatar.jpg" alt="Chân dung Vũ Văn Hải" />
         <strong>Vũ Văn Hải</strong>

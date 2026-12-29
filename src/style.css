@@ -742,7 +742,6 @@ th {
 }
 @media screen {
   body,
-  .logo span,
   .hero h1,
   .projects .row span {
     font-family: "Times New Roman", Times, serif;
@@ -759,17 +758,7 @@ th {
     font-size: 16px;
     color: var(--deep);
   }
-  .logo span {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    border: 1px solid var(--green);
-    font-size: 18px;
-    letter-spacing: -0.05em;
-    font-weight: 400;
-  }
+
   .btn,
   .projects .row,
   .film,
