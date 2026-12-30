@@ -1,9 +1,9 @@
 .stage {
   display: grid;
   place-items: center;
-  --green: #006b3c;
-  --deep: #10291f;
-  --mint: #edf9f1;
+  --primary: #9b1916;
+  --deep: #601513;
+  --tint: #fff1f0;
   perspective: 950px;
   padding: 105px 0 30px;
   animation: float 6s ease-in-out infinite;
@@ -15,10 +15,10 @@
   padding: 26px 27px;
   border-radius: 14px;
   background: linear-gradient(
-    var(--green) 76px,
+    var(--primary) 76px,
     white 76px,
     white 75%,
-    var(--mint)
+    var(--tint)
   );
   border: 1px solid var(--line);
   box-shadow:
@@ -26,7 +26,7 @@
     inset 0 1px 20px #ffffff33;
   transform: rotateY(var(--angle, 0deg)) rotateZ(4deg);
   transition: transform 0.25s;
-  color: #405e50;
+  color: #604543;
 }
 .card:before,
 .card:after {
@@ -37,7 +37,7 @@
   background: linear-gradient(
     180deg,
     transparent,
-    var(--green) 55%,
+    var(--primary) 55%,
     var(--deep)
   );
   width: 42px;
@@ -76,7 +76,7 @@
   border: 1px solid white;
   box-shadow:
     0 0 0 5px white,
-    0 6px 18px #00392329;
+    0 6px 18px #58111029;
 }
 .card strong {
   display: block;
@@ -88,7 +88,7 @@
   border-top: 1px solid var(--line);
   margin-top: 23px;
   padding-top: 18px;
-  color: var(--green);
+  color: var(--primary);
 }
 .bottom i {
   width: 83px;
@@ -97,7 +97,7 @@
     90deg,
     var(--deep) 0 2px,
     transparent 2px 5px,
-    var(--green) 5px 6px,
+    var(--primary) 5px 6px,
     transparent 6px 8px,
     var(--ink) 8px 12px,
     transparent 12px 14px
@@ -129,10 +129,10 @@
     width: 230px;
     padding: 16px;
     background: linear-gradient(
-      var(--green) 54px,
+      var(--primary) 54px,
       white 54px,
       white 75%,
-      var(--mint)
+      var(--tint)
     );
     font-size: 14px;
   }
@@ -158,7 +158,7 @@
   display: block;
   width: 30px;
   height: 30px;
-  background: white url(/vnu-ul-green.png) center/90% no-repeat;
+  background: white url(/vnu-ul.png) center/90% no-repeat;
   border-radius: 50%;
   margin-block: -7px;
 }

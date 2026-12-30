@@ -2,11 +2,11 @@
   box-sizing: border-box;
 }
 html {
-  --green: #006b3c;
-  --deep: #004e30;
-  --ink: #112e23;
-  --line: #cfe3d8;
-  --mint: #edf9f1;
+  --primary: #9b1916;
+  --deep: #741512;
+  --ink: #301817;
+  --line: #ebd5d3;
+  --tint: #fff1f0;
   scroll-behavior: smooth;
   background: #fff;
   color: var(--ink);
@@ -61,7 +61,7 @@ button {
 }
 a:hover,
 nav .active {
-  color: var(--green);
+  color: var(--primary);
 }
 nav a {
   display: flex;
@@ -76,7 +76,7 @@ nav a:after {
   left: 0;
   width: 100%;
   height: 1px;
-  background: var(--green);
+  background: var(--primary);
   border-radius: 3px;
   transform: scaleX(0);
   transition: transform 0.22s;
@@ -86,7 +86,7 @@ nav a:is(.active, :hover, :focus-visible):after {
 }
 .btn {
   display: inline-flex;
-  background: var(--green);
+  background: var(--primary);
   padding: 17px 25px;
   border-radius: 2px;
   color: white;
@@ -96,15 +96,15 @@ nav a:is(.active, :hover, :focus-visible):after {
 }
 .btn:hover {
   background: var(--deep);
-  box-shadow: 0 8px 18px #006b3c26;
+  box-shadow: 0 8px 18px #9b191626;
   transform: translateY(-3px);
   color: white;
 }
 .small,
 .quiet {
-  color: var(--green);
+  color: var(--primary);
   background: #fff;
-  box-shadow: inset 0 0 0 1px #86b89e;
+  box-shadow: inset 0 0 0 1px #c88d89;
 }
 .small {
   font-size: 14px;
@@ -144,7 +144,7 @@ small {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: var(--green);
+  color: var(--primary);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 1.4px;
@@ -164,13 +164,13 @@ h2 {
 }
 em {
   font-style: normal;
-  color: var(--green);
+  color: var(--primary);
 }
 p,
 .excerpt {
   font-size: clamp(16px, 1.35vw, 20px);
   line-height: 1.8;
-  color: #395648;
+  color: #523c3a;
   overflow-wrap: anywhere;
 }
 article,
@@ -192,14 +192,14 @@ article,
   font-size: clamp(21px, 3vw, 38px);
 }
 .row:hover {
-  background-color: var(--mint);
+  background-color: var(--tint);
 }
 .row span,
 sub,
 figcaption,
 footer {
   font-size: 14px;
-  color: #50685e;
+  color: #705553;
 }
 .row div {
   flex: 1;
@@ -210,13 +210,13 @@ b {
   margin-top: 8px;
 }
 b {
-  color: var(--green);
+  color: var(--primary);
 }
 .excerpt b {
   margin-bottom: 6px;
 }
 .excerpt {
-  border-left: 2px solid var(--green);
+  border-left: 2px solid var(--primary);
   padding-left: 18px;
   margin: 20px 0;
   font-size: 16px;
@@ -315,7 +315,7 @@ header {
   transform: scale(0.97);
 }
 :is(a, button):focus-visible {
-  outline: 3px solid var(--green);
+  outline: 3px solid var(--primary);
   outline-offset: 4px;
 }
 .row div {
@@ -326,13 +326,13 @@ header {
 }
 dialog button {
   min-height: 44px;
-  color: var(--green);
+  color: var(--primary);
 }
 dialog[open] {
   animation: enter 0.24s ease-out;
 }
 th {
-  background: var(--mint);
+  background: var(--tint);
 }
 @media screen and (prefers-reduced-motion: no-preference) {
   .hero .actions {
@@ -436,15 +436,15 @@ th {
   article > small {
     flex-wrap: wrap;
     letter-spacing: 0.08em;
-    color: #48685a;
+    color: #724947;
   }
   article > small span {
     font-size: clamp(17px, 1.5vw, 21px);
     font-weight: 800;
-    color: var(--green);
+    color: var(--primary);
     padding-right: 16px;
     margin-right: 6px;
-    border-right: 1px solid #97b7a5;
+    border-right: 1px solid #cda09c;
   }
   article h1 {
     font-size: clamp(30px, 3.4vw, 48px);
@@ -463,14 +463,14 @@ th {
     display: block;
     max-width: 940px;
     margin: auto;
-    color: var(--green);
+    color: var(--primary);
   }
   .row {
     font-size: clamp(20px, 2.2vw, 30px);
   }
   .row span {
     font-size: 18px;
-    color: var(--green);
+    color: var(--primary);
   }
 }
 .gallery {
@@ -486,7 +486,7 @@ th {
   flex-wrap: wrap;
   margin-bottom: 22px;
   font-size: 13px;
-  color: var(--green);
+  color: var(--primary);
 }
 .caption h2 {
   margin: 0;
@@ -502,7 +502,7 @@ th {
   border-radius: 2px;
 }
 .film:focus-visible {
-  outline: 3px solid var(--green);
+  outline: 3px solid var(--primary);
   outline-offset: 4px;
 }
 .film img {
@@ -591,7 +591,7 @@ th {
     font:
       600 12px/1.5 "Be Vietnam Pro",
       sans-serif;
-    color: var(--green);
+    color: var(--primary);
   }
   .projects .row span {
     text-transform: uppercase;
@@ -619,8 +619,8 @@ th {
     border-top: 1px solid var(--line);
   }
   .projects .row:is(:hover, :focus-visible) {
-    background: var(--mint);
-    border-color: var(--green);
+    background: var(--tint);
+    border-color: var(--primary);
     transform: translateY(-3px);
   }
   .jump {
@@ -654,12 +654,12 @@ th {
   }
   article h2:target {
     text-decoration: underline;
-    text-decoration-color: #a5d6bc;
+    text-decoration-color: #ecaaa6;
     text-underline-offset: 7px;
   }
   article .excerpt {
     font-size: 18px;
-    background: #f6fbf8;
+    background: #fff8f7;
     padding: 16px 20px;
     margin: 12px 0;
   }
@@ -682,7 +682,7 @@ th {
     font-size: 16px;
   }
   tbody tr:nth-child(even) {
-    background: #f6fbf8;
+    background: #fff8f7;
   }
   @media (max-width: 700px) {
     .jump {
@@ -773,7 +773,7 @@ th {
     min-height: 80svh;
     position: relative;
     isolation: isolate;
-    background: linear-gradient(115deg, white, var(--mint));
+    background: linear-gradient(115deg, white, var(--tint));
   }
   .hero:before {
     content: "";
@@ -805,7 +805,7 @@ th {
   }
   .headline i {
     font-size: 20px;
-    color: var(--green);
+    color: var(--primary);
   }
   .intro {
     padding-left: 6vw;

@@ -61,8 +61,10 @@ function App() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
     document.title =
-      (document.querySelector("h1")?.textContent || "Portfolio") +
-      " | Vũ Văn Hải";
+      pathname === "/"
+        ? "Vũ Văn Hải | Portfolio"
+        : (document.querySelector("h1")?.textContent || "Portfolio") +
+          " | Vũ Văn Hải";
     document.querySelector("main")?.focus({ preventScroll: true });
   }, [pathname]);
   return (

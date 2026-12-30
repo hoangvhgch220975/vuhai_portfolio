@@ -4,7 +4,7 @@ export function Header() {
     <header>
       <Link className="logo" to="/">
         <img
-          src="/vnu-ul-green.png"
+          src="/vnu-ul.png"
           width="44"
           height="44"
           alt="Trường Đại học Luật, ĐHQGHN"
