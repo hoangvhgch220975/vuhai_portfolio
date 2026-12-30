@@ -19,6 +19,7 @@ export function Badge() {
         <img src="/avatar.jpg" alt="Chân dung Vũ Văn Hải" />
         <strong>Vũ Văn Hải</strong>
         <div>Luật kinh doanh</div>
+        <div className={styles.studentId}>MSSV: 25063098</div>
         <div className={styles.bottom}>
           K70LKD-B <i />
         </div>

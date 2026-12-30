@@ -90,6 +90,11 @@
   padding-top: 18px;
   color: var(--primary);
 }
+.studentId {
+  margin-top: 6px;
+  font: 600 14px "Be Vietnam Pro", sans-serif;
+  color: var(--deep);
+}
 .bottom i {
   width: 83px;
   height: 25px;
