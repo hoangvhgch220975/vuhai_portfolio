@@ -586,21 +586,20 @@ th {
     padding: 26px;
     font-size: clamp(19px, 1.65vw, 25px);
   }
-  .projects .row span,
-  .projects strong {
-    font:
-      600 12px/1.5 "Be Vietnam Pro",
-      sans-serif;
-    color: var(--primary);
+  .projects .row {
+    position: relative;
+    padding-right: 48px;
   }
-  .projects .row span {
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  .projects .row b {
+    display: inline;
+    color: var(--primary);
+    white-space: nowrap;
   }
   .projects i {
+    position: absolute;
+    right: 18px;
+    top: 20px;
+    color: var(--primary);
     font: normal 22px serif;
   }
   .projects h2 {
@@ -742,8 +741,7 @@ th {
 }
 @media screen {
   body,
-  .hero h1,
-  .projects .row span {
+  .hero h1 {
     font-family: "Times New Roman", Times, serif;
   }
   header {
