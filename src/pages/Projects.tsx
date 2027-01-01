@@ -13,8 +13,6 @@ export function Projects() {
             Bài {p.number} <i aria-hidden="true">↗</i>
           </span>
           <h2>{p.title}</h2>
-          <p>{p.goal}</p>
-          <strong>{p.tool}</strong>
         </Link>
       ))}
     </section>

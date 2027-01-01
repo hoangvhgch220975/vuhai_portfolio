@@ -876,3 +876,48 @@ th {
     }
   }
 }
+.original :is(p, h1, h2, td, th) {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.original [data-marker] {
+  padding-left: 2em;
+  position: relative;
+}
+.original [data-marker]::before {
+  content: attr(data-marker);
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+}
+.original img {
+  max-width: 100%;
+}
+.original .table {
+  margin-block: 24px;
+}
+.original table {
+  width: 100%;
+}
+.projects .row h2 {
+  font-size: clamp(21px, 1.7vw, 26px);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+@media print {
+  .original table {
+    table-layout: fixed;
+  }
+  .original tr {
+    break-inside: auto;
+  }
+  .original h1 {
+    font-size: 18pt;
+  }
+  .original h2 {
+    font-size: 14pt;
+  }
+  .original figure {
+    margin: 10pt 0;
+  }
+}

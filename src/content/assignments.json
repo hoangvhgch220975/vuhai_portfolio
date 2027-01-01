@@ -1,0 +1,2190 @@
+[
+  {
+    "slug": "tep-tin",
+    "id": 1,
+    "number": "01",
+    "title": "Bài tập 1:Thao tác cơ bản với tệp tin và thư mục.",
+    "blocks": [
+      {
+        "text": "Bài tập 1:Thao tác cơ bản với tệp tin và thư mục.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thực hiện:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "1:Mở File Explorer: Nhấn tổ hợp phím Windows + E hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "                            ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-1.png",
+        "label": "Ảnh 1 · Bài 01"
+      },
+      {
+        "text": "2: Truy cập ổ đĩa/thư mục: Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước1:                                                                                                  Bước 2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-2.png",
+        "label": "Ảnh 2 · Bài 01"
+      },
+      {
+        "text": "                                                            ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-3.png",
+        "label": "Ảnh 3 · Bài 01"
+      },
+      {
+        "text": "           \n\n3:Tạo thư mục mới: Nhấp chuột phải vào một khoảng trống -> chọn New -> Folder. Đặt tên thư mục là ThucHanh_hotensinhvien (ví dụ: ThucHanh_NguyenVanA). Nhấn Enter. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước1:    ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-4.png",
+        "label": "Ảnh 4 · Bài 01"
+      },
+      {
+        "text": "Bước 2:\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-5.png",
+        "label": "Ảnh 5 · Bài 01"
+      },
+      {
+        "text": "    \n\n4:Vào thư mục vừa tạo: Nhấp đúp vào thư mục ThucHanh_NguyenVanA.    ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-6.png",
+        "label": "Ảnh 6 · Bài 01"
+      },
+      {
+        "text": "\n\n5:Tạo tệp tin văn bản: Nhấp chuột phải vào khoảng trống -> New -> Text Document. Đặt tên là GhiChu.txt. Nhấn Enter.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước1:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-7.png",
+        "label": "Ảnh 7 · Bài 01"
+      },
+      {
+        "text": "\nBước 2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-8.png",
+        "label": "Ảnh 8 · Bài 01"
+      },
+      {
+        "text": "6:Đổi tên tệp tin: Nhấp chuột phải vào tệp GhiChu.txt -> chọn Rename. Đổi tên thành GhiChuQuanTrong.txt. Nhấn Enter.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước 1:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-9.png",
+        "label": "Ảnh 9 · Bài 01"
+      },
+      {
+        "text": "\nBước 2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-10.png",
+        "label": "Ảnh 10 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "7:Tạo thư mục con: Trong thư mục ThucHanh_NguyenVanA, nhấp chuột phải -> New -> Folder. Đặt tên là TaiLieu.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước 1:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-11.png",
+        "label": "Ảnh 11 · Bài 01"
+      },
+      {
+        "text": "\nBước 2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-12.png",
+        "label": "Ảnh 12 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "8:Sao chép tệp tin (Copy & Paste):",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Copy (hoặc chọn tệp rồi nhấn Ctrl + C).",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống bên trong -> chọn Paste (hoặc nhấn Ctrl + V). Bây giờ bạn có một bản sao của tệp trong thư mục TaiLieu.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Bước 1:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-13.png",
+        "label": "Ảnh 13 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước 2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-14.png",
+        "label": "Ảnh 14 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước 3:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-15.png",
+        "label": "Ảnh 15 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "9:Di chuyển tệp tin (Cut & Paste):",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Quay lại thư mục ThucHanh_NguyenVanA. Tạo một tệp mới tên là DiChuyen.txt.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Nhấp chuột phải vào tệp DiChuyen.txt -> chọn Cut (hoặc chọn tệp rồi nhấn Ctrl + X).",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống -> chọn Paste (hoặc nhấn Ctrl + V). Tệp gốc đã biến mất khỏi vị trí cũ và chỉ còn ở vị trí mới.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Bước1:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-16.png",
+        "label": "Ảnh 16 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-17.png",
+        "label": "Ảnh 17 · Bài 01"
+      },
+      {
+        "text": "Bước3:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-18.png",
+        "label": "Ảnh 18 · Bài 01"
+      },
+      {
+        "text": "Bước4:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-19.png",
+        "label": "Ảnh 19 · Bài 01"
+      },
+      {
+        "text": "10:Xóa tệp tin: Trong thư mục TaiLieu, nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Delete. Tệp sẽ được chuyển vào Thùng rác (Recycle Bin).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-20.png",
+        "label": "Ảnh 20 · Bài 01"
+      },
+      {
+        "text": "\n",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "11:Xóa vĩnh viễn: Chọn tệp DiChuyen.txt, nhấn giữ phím Shift và nhấn phím Delete. Một cảnh báo sẽ hiện ra. Nếu đồng ý, tệp sẽ bị xóa vĩnh viễn mà không qua Thùng rác.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-21.png",
+        "label": "Ảnh 21 · Bài 01"
+      },
+      {
+        "text": "12:Khôi phục từ Thùng rác (Tùy chọn): Tìm biểu tượng Recycle Bin trên màn hình nền, nhấp đúp để mở. Tìm tệp GhiChuQuanTrong.txt đã xóa, nhấp chuột phải vào nó và chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước 1:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-22.png",
+        "label": "Ảnh 22 · Bài 01"
+      },
+      {
+        "file": "1-23.png",
+        "label": "Ảnh 23 · Bài 01"
+      },
+      {
+        "text": "Bước 2:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "1-24.png",
+        "label": "Ảnh 24 · Bài 01"
+      }
+    ]
+  },
+  {
+    "slug": "tra-cuu",
+    "id": 2,
+    "number": "02",
+    "title": "Đề tài lựa chọn:Pháp luật về bảo vệ dữ liệu cá nhân trong hoạt động thương mại điện tử tại Việt Nam.",
+    "blocks": [
+      {
+        "text": "Chuyên ngành:Luật kinh doanh.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Đề tài lựa chọn:Pháp luật về bảo vệ dữ liệu cá nhân trong hoạt động thương mại điện tử tại Việt Nam.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "I:ĐẶT VẤN ĐỀ VÀ MỤC TIÊU TÌM KIẾM",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Trong kỷ nguyên kinh tế số, dữ liệu cá nhân trở thành một tài sản kinh doanh vô giá của các doanh nghiệp thương mại điện tử (TMĐT). Tuy nhiên, việc thu thập, xử lý và mua bán dữ liệu trái phép đang đặt ra nhiều thách thức nghiêm trọng đối với quyền riêng tư của người tiêu dùng và an ninh mạng. Bài nghiên cứu tập trung tìm hiểu thực trạng pháp lý, hiệu quả thi hành Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, Luật Bảo vệ quyền lợi người tiêu dùng 2023, cũng như bài học kinh nghiệm từ Quy định bảo vệ dữ liệu chung (GDPR) của Liên minh Châu Âu đối với các doanh nghiệp TMĐT tại Việt Nam.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "II. TIÊU CHÍ ĐÁNH GIÁ ĐỘ TIN CẬY CỦA NGUỒN THÔNG TIN",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Mỗi tài liệu thu thập được đánh giá dựa trên 5 tiêu chí chuẩn hóa:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "1:Tác giả (Authority): Học hàm, học vị, chuyên môn và độ uy tín trong lĩnh vực Luật Kinh doanh/Luật Công nghệ.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2:Cơ quan xuất bản (Publisher): Nhà xuất bản uy tín, tạp chí chuyên ngành có phản biện (peer-reviewed), hoặc cơ sở dữ liệu học thuật quốc tế.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3:Phương pháp nghiên cứu (Methodology): Phương pháp phân tích luật học, so sánh pháp luật, nghiên cứu định tính/định lượng rõ ràng, logic.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "4:Trích dẫn (Citation): Mức độ ảnh hưởng thông qua số lượng và chất lượng lượt trích dẫn từ cộng đồng học thuật.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "5:Tính cập nhật (Currency): Độ mới của thông tin (ưu tiên các tài liệu xuất bản từ năm 2018–2024 để phản ánh đúng các quy định pháp luật hiện hành).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "III. BẢNG TỔNG HỢP VÀ XẾP HẠNG NGUỒN THÔNG TIN",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "rows": [
+          [
+            "STT",
+            "Tên tài liệu / Tác giả",
+            "Loại nguồn",
+            "Đánh giá tóm tắt (Tác giả, NXB, Phương pháp, Trích dẫn, Cập nhật)",
+            "Xếp hạng"
+          ],
+          [
+            "1",
+            "Nguyen, T.H. (2023)",
+            "Bài báo khoa học (Tạp chí phản biện)",
+            "Tác giả: Tiến sĩ Luật học; NXB: Tạp chí Dân chủ & Pháp luật; PPNC: Phân tích quy phạm; Trích dẫn: Cao; Tính cập nhật: Mới (2023).",
+            "A (Rất cao)"
+          ],
+          [
+            "2",
+            "Vo, T.N. & Le, M.C. (2022)",
+            "Bài báo khoa học (Tạp chí phản biện)",
+            "Tác giả: Giảng viên ĐH Luật TP.HCM; NXB: Tạp chí Khoa học Pháp lý Việt Nam; PPNC: So sánh luật học (GDPR vs VN); Trích dẫn: Cao; Tính cập nhật: Cập nhật tốt.",
+            "A (Rất cao)"
+          ],
+          [
+            "3",
+            "Voigt, P. & von dem Bussche, A. (2017)",
+            "Sách chuyên khảo quốc tế",
+            "Tác giả: Chuyên gia pháp lý quốc tế; NXB: Springer; PPNC: Tổng hợp hệ thống chuẩn mực GDPR; Trích dẫn: Rất cao (>3000 citations); Tính cập nhật: Chuẩn mực nền tảng.",
+            "A (Rất cao)"
+          ],
+          [
+            "4",
+            "Pham, K.D. (2021)",
+            "Bài báo khoa học (Tạp chí quốc tế)",
+            "Tác giả: Nghiên cứu sinh Luật; NXB: Asian Journal of Law and Society (Cambridge Core); PPNC: Định tính & Khảo sát thực tiễn; Trích dẫn: Cao; Tính cập nhật: Cập nhật tốt.",
+            "A (Rất cao)"
+          ],
+          [
+            "5",
+            "Tran, V.N. (2022)",
+            "Bài báo khoa học (Tạp chí phản biện)",
+            "Tác giả: PGS.TS Luật Kinh tế; NXB: Tạp chí Luật học (ĐH Luật Hà Nội); PPNC: Phân tích thực tiễn tranh chấp TMĐT; Trích dẫn: Trung bình - Cao; Tính cập nhật: Tốt.",
+            "A (Rất cao)"
+          ],
+          [
+            "6",
+            "Do, T.T. (2023)",
+            "Bài báo khoa học (Tạp chí phản biện)",
+            "Tác giả: Thạc sĩ Luật Kinh tế; NXB: Tạp chí Nghề Luật; PPNC: Rà soát Nghị định 13/2023/NĐ-CP; Trích dẫn: Trung bình; Tính cập nhật: Rất mới.",
+            "B (Cao)"
+          ],
+          [
+            "7",
+            "Luu, H.P. (2020)",
+            "Sách chuyên khảo",
+            "Tác giả: Chuyên gia Luật TMĐT; NXB: NXB Tư Pháp; PPNC: Lý luận & Bình luận án; Trích dẫn: Cao trong nước; Tính cập nhật: Trung bình.",
+            "B (Cao)"
+          ],
+          [
+            "8",
+            "World Bank (2021)",
+            "Báo cáo cơ sở dữ liệu mở",
+            "Tác giả: Nhóm chuyên gia WB; NXB: World Bank Open Knowledge Repository; PPNC: Thống kê kinh tế & định tính chính sách; Trích dẫn: Rất cao; Tính cập nhật: Phù hợp.",
+            "B (Cao)"
+          ],
+          [
+            "9",
+            "UNCTAD (2022)",
+            "Báo cáo cơ sở dữ liệu mở",
+            "Tác giả: Tổ chức Liên Hợp Quốc; NXB: UNCTAD; PPNC: Tổng hợp dữ liệu toàn cầu; Trích dẫn: Rất cao; Tính cập nhật: Mới.",
+            "B (Cao)"
+          ],
+          [
+            "10",
+            "Cục Cạnh tranh & Bảo vệ người tiêu dùng (2023)",
+            "Cổng thông tin mở (Website Bộ Công Thương)",
+            "Tác giả: Cơ quan quản lý nhà nước; NXB: Bộ Công Thương Việt Nam; PPNC: Thống kê hành chính & Báo cáo thực thi; Trích dẫn: Phổ biến; Tính cập nhật: Rất mới.",
+            "C (Trung bình-khá)"
+          ]
+        ]
+      },
+      {
+        "text": "IV. DANH MỤC TÀI LIỆU THAM KHẢO (THEO CHUẨN HARVARD).",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Lưu ý quy cách Harvard: Các tài liệu được sắp xếp theo thứ tự bảng chữ cái (A-Z) của họ/tên tác giả. Định dạng tuân thủ strict chuẩn: Họ, Tên viết tắt. (Năm xuất bản) 'Tên bài viết/Chương', Tên Tạp chí/NXB, Thông tin chi tiết",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "1:Cục Cạnh tranh và Bảo vệ người tiêu dùng (2023) Báo cáo thường niên về công tác bảo vệ quyền lợi người tiêu dùng trong hoạt động thương mại điện tử, Bộ Công Thương Việt Nam. Available at: [https://vcca.gov.vn](https://vcca.gov.vn) (Accessed: 15 October 2026).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2:Do, T.T. (2023) 'Một số điểm mới của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và tác động đối với doanh nghiệp thương mại điện tử', Tạp chí Nghề Luật, (5), pp. 42-48.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3:Luu, H.P. (2020) Pháp luật về thương mại điện tử tại Việt Nam: Lý luận và thực tiễn, Hà Nội: Nhà xuất bản Tư Pháp.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "4:Nguyen, T.H. (2023) 'Hoàn thiện pháp luật bảo vệ dữ liệu cá nhân trong giao dịch thương mại điện tử ở Việt Nam hiện nay', Tạp chí Dân chủ và Pháp luật, 378(9), pp. 15-22.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "5:Pham, K.D. (2021) 'Consumer privacy protection in Vietnamese e-commerce law: A critical appraisal', Asian Journal of Law and Society, 8(2), pp. 310-332.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "6:Tran, V.N. (2022) 'Trách nhiệm pháp lý của sàn giao dịch thương mại điện tử trong việc bảo mật thông tin khách hàng', Tạp chí Luật học, (8), pp. 55-63.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "7:UNCTAD (2022) Data Protection and Privacy Legislation Worldwide, United Nations Conference on Trade and Development. Available at: [https://unctad.org](https://unctad.org) (Accessed: 12 October 2026).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "8:Vo, T.N. and Le, M.C. (2022) 'Bảo vệ dữ liệu cá nhân theo GDPR của Liên minh Châu Âu và bài học kinh nghiệm cho pháp luật Việt Nam', Tạp chí Khoa học Pháp lý Việt Nam, 151(3), pp. 28-39.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "9:Voigt, P. and von dem Bussche, A. (2017) The EU General Data Protection Regulation (GDPR): A Practical Guide, 1st edn. Cham: Springer International Publishing.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "10:World Bank (2021) Vietnam Digital Economy Report: Towards Safe and Secure Data Ecosystems, Washington, D.C.: World Bank Group.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "V:KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM TÌM KIẾM TÀI LIỆU.",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1:Phân bổ nguồn tài liệu: Danh mục trên đảm bảo đầy đủ 5 bài báo khoa học có phản biện (Nguyen 2023, Vo & Le 2022, Pham 2021, Tran 2022, Do 2023), 2 sách chuyên khảo (Voigt & von dem Bussche 2017, Luu 2020), 2 báo cáo từ CSDL mở quốc tế (World Bank 2021, UNCTAD 2022) và 1 nguồn báo cáo chính thống từ cơ quan quản lý (Bộ Công Thương).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2:Kỹ năng tra cứu:·  ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tra cứu từ khóa nâng cao trên Google Scholar (\"data protection\" AND \"e-commerce\" AND \"Vietnam\") giúp lọc ra các bài báo quốc tế uy tín.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tra cứu trên CSDL Thư viện trường / Tạp chí chuyên ngành giúp tiếp cận các phân tích cập nhật nhất về Nghị định 13/2023/NĐ-CP.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3:Độ tin cậy: Các tài liệu đều đạt mức độ tin cậy từ Cao đến Rất cao, đáp ứng đầy đủ yêu cầu khắt khe về mặt phương pháp luận và tính khoa học cho bài tập lớn ngành Luật Kinh doanh.",
+        "marker": "",
+        "heading": false
+      }
+    ]
+  },
+  {
+    "slug": "prompt",
+    "id": 3,
+    "number": "03",
+    "title": " Chọn 3 tác vụ học tập phổ biến và viết với 3 dạng Prompt khác nhau.",
+    "blocks": [
+      {
+        "text": " Chọn 3 tác vụ học tập phổ biến và viết với 3 dạng Prompt khác nhau.",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Tóm tắt một bài đọc/tài liệu học thuật",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1:Prompt đơn giản.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Hãy tóm tắt tài liệu học thuật dưới đây thành 3–5 gạch đầu dòng ngắn gọn. Tập trung vào mục tiêu nghiên cứu, kết quả nổi bật và kết luận chính.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2:Prompt cải tiến.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mục tiêu & Câu hỏi nghiên cứu: Vấn đề chính tác giả giải quyết là gì? ",
+        "marker": "1.",
+        "heading": false
+      },
+      {
+        "text": "Phương pháp luận: Mẫu nghiên cứu, công cụ hoặc cách tiếp cận thu thập/xử lý dữ liệu.",
+        "marker": "2.",
+        "heading": false
+      },
+      {
+        "text": "Kết quả cốt lõi: 3–4 phát hiện định lượng hoặc định tính quan trọng nhất (kèm số liệu nổi bật nếu có)",
+        "marker": "3.",
+        "heading": false
+      },
+      {
+        "text": "Ý nghĩa & Đóng góp: Đóng góp của bài viết đối với lý thuyết hoặc thực tiễn.",
+        "marker": "4.",
+        "heading": false
+      },
+      {
+        "text": "Hạn chế: Những điểm hạn chế mà nghiên cứu tự chỉ ra.",
+        "marker": "5.",
+        "heading": false
+      },
+      {
+        "text": "Quy cách trình bày: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Giọng văn học thuật, khách quan, chính xác. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Độ dài khoảng 300–400 từ. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Dùng gạch đầu dòng rõ ràng trong từng mục.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3:Prompt nâng cao.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[VAI TRÒ & NGUYÊN TẮC] Đóng vai trò là Chuyên gia Thẩm định Khoa học. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tóm tắt tài liệu dựa 100% vào dữ kiện gốc, không suy diễn; nếu thiếu thông tin hãy ghi \"Không đề cập\".",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[VÍ DỤ MẪU] Đầu vào: \"Khảo sát 500 sinh viên: nhóm ngủ <6h/ngày có điểm GPA thấp hơn 15% (p < 0.05). Hạn chế: cỡ mẫu nhỏ.\" ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Đầu ra:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Vấn đề: Mối liên hệ giữa giấc ngủ và GPA.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Phương pháp: Khảo sát cắt ngang (n = 500 sinh viên).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Phát hiện: Ngủ <6h giảm 15% GPA (p < 0.05).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Hạn chế: Cỡ mẫu nhỏ. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[QUY TRÌNH & ĐỊNH DẠNG ĐẦU RA] 1.<thinking>: Suy nghĩ từng bước (1) Luận điểm chính -> (2) Phương pháp/Dữ liệu -> (3) Phát hiện kèm số liệu -> (4) Hạn chế. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Báo cáo chính thức:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Executive Summary (Tóm tắt trong 2 câu).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Bảng phân tích: Gồm 4 cột [Yếu tố | Nội dung | Dẫn chứng/Số liệu] cho: Vấn đề, Phương pháp, Phát hiện cốt lõi, Hạn chế.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Giải thích một khái niệm phức tạp",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1:Prompt đơn giản.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Hãy giải thích khái niệm [TÊN KHÁI NIỆM] bằng ngôn ngữ đơn giản, dễ hiểu cho người mới bắt đầu. Sử dụng một ví dụ thực tế hoặc một phép so sánh đời thường để minh họa.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2:Prompt cải tiến.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bạn là một giảng viên có khả năng diễn đạt các vấn đề phức tạp thành nội dung dễ hiểu. Hãy giải thích khái niệm [TÊN KHÁI NIỆM] theo dàn ý sau:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Định nghĩa ngắn gọn: Bản chất khái niệm trong 1–2 câu (không dùng biệt ngữ).",
+        "marker": "1.",
+        "heading": false
+      },
+      {
+        "text": "Phép so sánh trực quan (Analogy): Dùng một hình ảnh hoặc tình huống đời sống tương đồng để mô tả cách thức hoạt động.",
+        "marker": "2.",
+        "heading": false
+      },
+      {
+        "text": "Cơ chế cốt lõi: Phân tích 3 yếu tố hoặc bước vận hành quan trọng nhất cấu thành khái niệm.",
+        "marker": "3.",
+        "heading": false
+      },
+      {
+        "text": "Trường hợp ứng dụng: Một ví dụ thực tế cho thấy khái niệm này được áp dụng như thế nào trong đời sống hoặc công việc.",
+        "marker": "4.",
+        "heading": false
+      },
+      {
+        "text": "Sai lầm phổ biến: Một ngộ nhận hay gặp nhất về khái niệm này và lý do tại sao nó sai.",
+        "marker": "5.",
+        "heading": false
+      },
+      {
+        "text": "Yêu cầu: Nếu bắt buộc dùng thuật ngữ kỹ thuật, hãy chú thích nghĩa ngay trong ngoặc đơn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3:Prompt nâng cao.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[VAI TRÒ & TIÊU CHUẨN] Đóng vai trò là một chuyên gia truyền thông khoa học (áp dụng phương pháp Feynman). Nhiệm vụ của bạn là bóc tách khái niệm [TÊN KHÁI NIỆM] sao cho người không có chuyên môn vẫn hiểu sâu sắc mà không làm mất đi tính chính xác kỹ thuật.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[VÍ DỤ MẪU - FEW-SHOT] ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Khái niệm: Điện toán đám mây (Cloud Computing) ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Bản chất 1 câu: Thuê hạ tầng máy tính qua Internet thay vì tự mua và vận hành máy cứng. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Phép ẩn dụ: Mua điện từ lưới điện quốc gia thay vì tự đặt máy phát điện trong nhà. - Cơ chế: Ảo hóa tài nguyên (Virtualization) -> Phân phối qua mạng -> Đo lường theo mức sử dụng thực tế (Pay-as-you-go). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Đính chính ngộ nhận: Dữ liệu không bay \"lơ lửng trên trời\" mà nằm tại các trung tâm dữ liệu khổng lồ có địa chỉ vật lý cụ thể. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[QUY TRÌNH TƯ DUY - CHAIN-OF-THOUGHT] Trước khi viết câu trả lời, hãy nháp các bước sau trong thẻ <thinking>: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Phân tích gốc rễ: Khái niệm này ra đời để giải quyết vấn đề nan giải nào? ",
+        "marker": "1.",
+        "heading": false
+      },
+      {
+        "text": "Chọn phép ẩn dụ: Chọn hình ảnh tương đồng cao nhất về cơ chế logic, loại bỏ ẩn dụ gây hiểu lầm. ",
+        "marker": "2.",
+        "heading": false
+      },
+      {
+        "text": "Lọc biệt ngữ: Xác định các thuật ngữ chuyên môn cần giải mã hoặc thay thế. ",
+        "marker": "3.",
+        "heading": false
+      },
+      {
+        "text": "Điểm nghẽn tiếp thu: Người mới hay bị rối ở chi tiết nào nhất? ",
+        "marker": "4.",
+        "heading": false
+      },
+      {
+        "text": "[ĐỊNH DẠNG ĐẦU RA] Sau thẻ <thinking>, trình bày nội dung theo định dạng: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tổng quan cốt lõi (Bản chất khái niệm cô đọng trong 1 câu). ",
+        "marker": "1.",
+        "heading": false
+      },
+      {
+        "text": "Phân tầng nhận thức: ",
+        "marker": "2.",
+        "heading": false
+      },
+      {
+        "text": "- Cấp độ vỡ lòng: Giải thích kèm 1 phép so sánh đời thường hoàn chỉnh. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Cấp độ bản chất: 3 nguyên lý kỹ thuật vận hành nền tảng (trình bày dạng gạch đầu dòng).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bảng phân biệt: Lập bảng 3 cột [Ngộ nhận thường gặp | Thực tế chuẩn xác | Lý do sai lầm]. ",
+        "marker": "3.",
+        "heading": false
+      },
+      {
+        "text": "Mini Test: Đưa ra 1 câu hỏi kiểm tra nhanh (kèm đáp án ẩn) để người đọc tự đánh gía.",
+        "marker": "4.",
+        "heading": false
+      },
+      {
+        "text": "Tạo bộ ôn tập câu hỏi cho 1 chủ đề.",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1:Prompt giản đơn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tạo cho tôi một bộ gồm 5 câu hỏi trắc nghiệm và 2 câu hỏi tự luận để ôn tập chủ đề [TÊN CHỦ ĐỀ]. Cung cấp đáp án và giải thích ngắn gọn ở cuối.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2:Prompt cải tiến.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bạn là một giáo viên chuyên môn. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Hãy thiết kế một bộ câu hỏi ôn tập toàn diện cho chủ đề [TÊN CHỦ ĐỀ] dành cho đối tượng [ĐỐI TƯỢNG HỌC/CẤP ĐỘ] theo cấu trúc sau: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Phần 1: 5 câu hỏi trắc nghiệm (Multiple Choice) ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Mỗi câu có 4 lựa chọn (A, B, C, D) với các phương án nhiễu hợp lý, tránh câu hỏi nhận biết quá hiển nhiên. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Bao quát các khái niệm cốt lõi của chủ đề. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Phần 2: 3 câu hỏi tự luận/tình huống (Short Answer/Case Study) ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Yêu cầu người học vận dụng kiến thức, phân tích hoặc so sánh thay vì chỉ nhớ thuộc lòng định nghĩa. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Phần 3: Hướng dẫn giải chi tiết ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Trắc nghiệm: Nêu rõ đáp án đúng và lý do vì sao 3 đáp án còn lại sai. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Tự luận: Cung cấp barem ý chính cần có trong câu trả lời để đạt điểm tối đa. [TÊN CHỦ ĐỀ / TÀI LIỆU CẦN ÔN TẬP]: ...",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3:Prompt nâng cao.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[VAI TRÒ & TIÊU CHUẨN ĐÁNH GIÁ] ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Đóng vai trò là Chuyên gia Thiết kế Khảo thí & Đo lường Giáo dục. Nhiệm vụ của bạn là tạo một bộ câu hỏi ôn tập đánh giá sâu năng lực của người học theo Khung phân loại nhận thức Bloom (từ Hiểu, Vận dụng đến Phân tích/Đánh giá) cho chủ đề [TÊN CHỦ ĐỀ]. Yêu cầu kỹ thuật: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Phương án nhiễu (distractors) phải đánh trúng các lỗ hổng/ngộ nhận phổ biến, không dùng các đáp án ngô nghê hoặc phương án \"Tất cả các ý trên đều đúng/sai\". ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Đáp án và giải thích phải tách riêng ở cuối để phục vụ mục đích tự kiểm tra (active recall).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[VÍ DỤ MẪU - FEW-SHOT] ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Câu hỏi mẫu (Cấp độ Vận dụng): \"Doanh nghiệp A muốn cải thiện tỷ lệ chuyển đổi trên website nhưng ngân sách thử nghiệm hạn chế. Hành động nào sau đây tuân thủ đúng nguyên tắc của phương pháp Lean Startup? ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thuê công ty làm lại toàn bộ giao diện trong 3 tháng. ",
+        "marker": "A.",
+        "heading": false
+      },
+      {
+        "text": "Chạy thử nghiệm A/B trên một nút bấm kêu gọi hành động (CTA) trong 1 tuần.",
+        "marker": "B.",
+        "heading": false
+      },
+      {
+        "text": "Mở rộng ngân sách quảng cáo để tăng lưu lượng truy cập.",
+        "marker": "C.",
+        "heading": false
+      },
+      {
+        "text": "Giảm giá toàn bộ sản phẩm trên trang chủ.\" Đáp án & Phân tích mẫu: ",
+        "marker": "D.",
+        "heading": false
+      },
+      {
+        "text": "- Đáp án đúng: B (Vì Lean Startup ưu tiên chu trình Build-Measure-Learn nhanh, chi phí thấp với thử nghiệm cụ thể). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Phân tích bẫy: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "A tốn thời gian/chi phí lớn vi phạm nguyên tắc MVP; C và D giải quyết sai vấn đề cốt lõi (tỷ lệ chuyển đổi chứ không phải lưu lượng hay giá cả).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[QUY TRÌNH TƯ DUY - CHAIN-OF-THOUGHT] Trước khi tạo câu hỏi, hãy thực hiện phân tích trong thẻ <thinking>: ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Lập danh mục kiến thức: Xác định 3–4 khái niệm dễ nhầm lẫn hoặc quan trọng nhất của chủ đề. ",
+        "marker": "1.",
+        "heading": false
+      },
+      {
+        "text": "Thiết kế bẫy tư duy: Dự đoán 1 ngộ nhận phổ biến của người học ở từng khái niệm để đưa vào đáp án sai.",
+        "marker": "2.",
+        "heading": false
+      },
+      {
+        "text": "Phân bổ cấp độ Bloom: Đảm bảo tỷ lệ 30% Hiểu - 40% Vận dụng - 30% Phân tích/Đánh giá. --- [ĐỊNH DẠNG ĐẦU RA] Sau thẻ <thinking>, trình bày: ",
+        "marker": "3.",
+        "heading": false
+      },
+      {
+        "text": "ĐỀ BÀI ÔN TẬP: ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "- 4 câu trắc nghiệm tình huống (Scenario-based MCQs). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- 2 câu hỏi mở phân tích/so sánh chuyên sâu.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "BẢNG ĐÁP ÁN & GIẢI TRÌNH SƯ PHẠM: ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "- Tạo bảng gồm các cột: [Câu hỏi | Cấp độ Bloom | Đáp án đúng | Giải thích vì sao đúng | Phân tích vì sao các bẫy khác sai]. - Tiêu chí chấm điểm (Rubric) ngắn cho 2 câu hỏi mở. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "[THÔNG TIN ĐẦU VÀO] ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "- Chủ đề/Tài liệu ôn tập: [Điền chủ đề hoặc dán văn bản tại đây]",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "- Trình độ người học: [Ví dụ: Sinh viên năm 2 / Người mới đi làm / Luyện thi chứng chỉ...]",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "3-1.png",
+        "label": "Ảnh 1 · Bài 03"
+      },
+      {
+        "text": "Thử nghiệm các prompt với một công cụ AI (như ChatGPT) và so sánh kết quả.",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "rows": [
+          [
+            "Tiêu chí",
+            "Người tự viết ",
+            "AI tự tạo prompt"
+          ],
+          [
+            "Cách tiếp cận",
+            "Thực dụng & Hướng mục tiêu: Bắt đầu từ \"nỗi đau\" (pain point) và kết quả thực tế cần đạt được.",
+            "Quy chuẩn & Sách giáo khoa: Bám sát tuyệt đối các khung lý thuyết (Role, Context, Constraints...)."
+          ],
+          [
+            "Ngữ cảnh & Dữ liệu ngầm",
+            "Ngắn gọn, dùng từ ngữ chuyên ngành thực tế, dựa vào giả định ngầm hoặc kinh nghiệm làm việc sẵn có.",
+            "Đầy đủ, tường minh hóa mọi thứ, diễn giải cặn kẽ từng biến số và điều kiện biên."
+          ],
+          [
+            "Cấu trúc & Cú pháp",
+            "Linh hoạt, tự do; thường dùng dấu gạch đầu dòng, dấu phẩy, thậm chí viết tắt cốt để AI hiểu ý nhanh nhất.",
+            "Chặt chẽ, phân tầng rành mạch ([VAI TRÒ], <thinking>, [OUTPUT FORMAT], bảng biểu)."
+          ],
+          [
+            "Phản xạ thử sai (Iteration)",
+            "Viết ngắn trước -> thấy kết quả lệch -> chèn thêm lệnh cấm hoặc chỉnh sửa dần qua từng lượt chat.",
+            "Cố gắng giải quyết mọi tình huống ngay từ lượt đầu tiên (One-shot / Zero-shot hoàn hảo)."
+          ]
+        ]
+      },
+      {
+        "file": "3-2.png",
+        "label": "Ảnh 2 · Bài 03"
+      },
+      {
+        "text": "Một số prompt hiệu quả hơn 1 số prompt khác vì:",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "-Rõ biên phạm vi: Nêu cụ thể đối tượng, mục đích và độ dài để AI không trả lời chung chung.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Gán vai trò chuẩn: Ép AI dùng đúng văn phong và tư duy chuyên môn (ví dụ: luật sư, lập trình viên) thay vì kiến thức đại trà.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Đưa ví dụ mẫu (Few-shot): Cho xem trước 1 mẫu [Đầu vào $\\rightarrow$ Đầu ra] giúp AI bắt chước đúng định dạng chuẩn xác hơn giải thích bằng lời.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Bắt suy nghĩ từng bước (Chain-of-thought): Cho AI nháp các bước logic trước khi chốt đáp án, giúp tránh sai sót và tính toán ẩu.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Chặn điều cấm (Negative constraints): Ghi rõ điều không được làm (không bịa số liệu, không chào hỏi, không dùng từ sáo rỗng) để loại bỏ kết quả thừa.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tổng hợp các nguyên tắc và mẹo viết prompt hiệu quả dựa trên kết quả thử nghiệp",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "5 Nguyên tắc cốt lõi",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Khoanh vùng: Nêu rõ mục đích, đối tượng và độ dài; tránh câu lệnh chung chung.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Gán vai trò: Đặt chuyên môn cụ thể (luật sư, chuyên gia dữ liệu) để AI dùng đúng vốn từ và tư duy ngành.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Đưa mẫu (Few-shot): Kèm 1 ví dụ [Đầu vào -> Đầu ra] để AI làm theo thay vì giải thích dài dòng.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Bắt suy nghĩ từng bước: Yêu cầu nháp logic trước khi chốt đáp án để tránh lỗi tính toán, suy diễn ẩu.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Cài điều cấm: Ghi rõ điều không được làm (không bịa tin, không chào hỏi, không dùng từ sáo rỗng).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "4 Mẹo thực chiến",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Dùng nhãn phân đoạn: Tách rõ [VAI TRÒ], [BỐI CẢNH], [ĐẦU RA] để AI không sót lệnh.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Chặn ảo giác: Thêm câu: \"Nếu thiếu dữ liệu, ghi rõ 'Không có thông tin', không tự suy diễn\".",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Ép định dạng cứng: Yêu cầu trả lời dạng bảng, JSON hoặc gạch đầu dòng có số lượng cụ thể.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tối ưu qua hội thoại: Ra lệnh khung trước $\\rightarrow$ thấy lệch thì nắn chỉnh tiếp ở lượt chat sau, không cần viết quá dài ở câu đầu.",
+        "marker": "",
+        "heading": false
+      }
+    ]
+  },
+  {
+    "slug": "hop-tac",
+    "id": 4,
+    "number": "04",
+    "title": "ĐỀ TÀI: ỨNG DỤNG CÔNG CỤ HỢP TÁC TRỰC TUYẾN TRONG QUÁ TRÌNH THỰC HIỆN DỰ ÁN NHÓM",
+    "blocks": [
+      {
+        "text": "BÁO CÁO CÁ NHÂN",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "ĐỀ TÀI: ỨNG DỤNG CÔNG CỤ HỢP TÁC TRỰC TUYẾN TRONG QUÁ TRÌNH THỰC HIỆN DỰ ÁN NHÓM",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Họ và tên sinh viên: Vũ Văn Hải.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mã số sinh viên: 25063098",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Lớp / Môn học:Nhập môn công nghệ số (QHL3/QHL4)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thời gian thực hiện dự án: 01 tuần (Từ ngày9/11/2026 đến ngày 15/11/2026)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 1: TỔNG QUAN BỐI CẢNH DỰ ÁN VÀ VAI TRÒ CÁ NHÂN",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1.1. Bối cảnh và mục tiêu dự án",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Trong khuôn khổ học phần, nhóm chúng tôi gồm 06 thành viên đã cùng nhau thực hiện một dự án ngắn hạn kéo dài 01 tuần với chủ đề:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "“Triển khai kế hoạch truyền thông và xây dựng tài nguyên nội dung cho chiến dịch ra mắt sản phẩm”",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "1.2. Vai trò và trách nhiệm cá nhân",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Trong dự án này, tôi đảm nhận vai trò Điều phối tiến độ, Quản lý tài nguyên lưu trữ và Biên tập nội dung chính. Cụ thể, các mục tiêu cá nhân tôi đặt ra và trực tiếp thực hiện bao gồm:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Thiết lập không gian làm việc số chuẩn hóa trên 04 nền tảng hợp tác trực tuyến ngay trong ngày đầu tiên khởi động dự án.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Trực tiếp lên khung sườn, soạn thảo nội dung chi tiết cho các tài liệu trọng tâm và rà soát chéo sản phẩm của các thành viên khác.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Quản trị hệ thống thư mục lưu trữ dùng chung, đảm bảo mọi tệp tin đều được đặt tên đúng quy tắc, phân quyền hợp lý và không xảy ra tình trạng mất mát hoặc xung đột dữ liệu.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Theo dõi tiến độ hằng ngày của bản thân và duy trì luồng trao đổi thông tin thông suốt trên kênh giao tiếp nhóm",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 2: MÔ TẢ CHI TIẾT CÁC TÁC VỤ CÁ NHÂN TRÊN CÔNG CỤ HỢP TÁC",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1:Công cụ Quản lý dự án – Trello",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mục đích sử dụng: Trực quan hóa khối lượng công việc theo phương pháp Kanban, kiểm soát thời hạn hoàn thành (Deadline) và tự đánh giá năng suất cá nhân theo từng ngày.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Chi tiết các tác vụ đã thực hiện:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tham gia khởi tạo bảng làm việc chung mang tên Marketing Launch và thiết lập 04 cột trạng thái chuẩn hóa: To Do (Cần làm), In Progress (Đang thực hiện), Review (Chờ duyệt) và Done (Hoàn thành). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tự tạo và nhận trách nhiệm cho các thẻ công việc (Card) thuộc mảng nội dung và thiết kế cơ bản (ví dụ: Draft Blog Post, Design Landing Page Assets, Social Media Plan). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Trong từng thẻ công việc cá nhân, tôi chủ động gắn ảnh đại diện (Avatar) để xác nhận người phụ trách, gắn nhãn mức độ ưu tiên (High, Design), thiết lập ngày hết hạn cụ thể và chia nhỏ đầu việc thành các danh sách kiểm tra (Checklist) từ 4–5 bước nhỏ để dễ dàng theo dõi tiến độ từng bước.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "4-1.jpeg",
+        "label": "Ảnh 1 · Bài 04"
+      },
+      {
+        "text": "2:Công cụ Soạn thảo tài liệu cộng tác – Google Docs.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mục đích sử dụng: Xây dựng nội dung văn bản theo thời gian thực, phối hợp chỉnh sửa đa chiều và kiểm soát lịch sử đóng góp của từng thành viên.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Chi tiết các tác vụ đã thực hiện:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Trực tiếp khởi tạo tài liệu kế hoạch tổng thể (Q4 Product Launch Plan) và biên tập chi tiết các đề mục được phân công gồm: Tổng quan chiến dịch (Overview), Các cột mốc triển khai (Milestones) và Danh mục ấn phẩm truyền thông (Marketing Collateral). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Khi tham gia rà soát phần nội dung do thành viên khác viết, tôi không sửa đè trực tiếp lên văn bản gốc mà chuyển sang chế độ Đề xuất (Suggesting) để hệ thống ghi nhận rõ phần thêm/bớt, giúp tác giả gốc dễ dàng đối chiếu và phê duyệt.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Sử dụng tính năng Bình luận (Comment) gắn thẻ trực tiếp đồng đội tại các đoạn nội dung cần điều chỉnh thời gian hoặc thống nhất thuật ngữ (ví dụ: trao đổi về việc dời lịch triển khai sang tuần kế tiếp).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "4-2.png",
+        "label": "Ảnh 2 · Bài 04"
+      },
+      {
+        "text": "3. Công cụ Lưu trữ và Chia sẻ tệp – Google Drive",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mục đích sử dụng: Xây dựng kho lưu trữ dữ liệu tập trung (Single Source of Truth), phân loại tài nguyên khoa học và kiểm soát quyền truy cập an toàn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Chi tiết các tác vụ đã thực hiện:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Chủ động tạo thư mục gốc của dự án (Dự án mới) và thiết lập cấu trúc 04 thư mục con được đánh số thứ tự rõ ràng theo tiến trình công việc: 01_Ke_Hoach, 02_Tai_Nguyen_Thiet_Ke, 03_Noi_Dung_Chinh_Thuc, và 04_Bao_Cao. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Trực tiếp tải lên và quản lý các tệp tin cá nhân phụ trách vào đúng thư mục chức năng, bao gồm: Kế hoạch tổng thể.docx, Mockup Giao Diện.png, Báo cáo tiến độ.xlsx và Báo cáo tiến độ.png. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Thực hiện quy chuẩn hóa tên tệp trước khi lưu trữ (tránh để tên mặc định) và kiểm tra bảng thông tin chi tiết (Details) nhằm đảm bảo mọi tệp tin đều hiển thị rõ chủ sở hữu (Owner) và thời gian chỉnh sửa lần cuối (Last modified). ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Thiết lập phân quyền truy cập phù hợp: cấp quyền chỉnh sửa (Editor) cho thành viên cùng nhóm và quyền chỉ xem (Viewer) đối với các thư mục chứa sản phẩm đã chốt để tránh rủi ro chỉnh sửa ngoài ý muốn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "4-3.png",
+        "label": "Ảnh 3 · Bài 04"
+      },
+      {
+        "text": "4. Công cụ Giao tiếp nhóm – Discord",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mục đích sử dụng: Duy trì kênh giao tiếp chuyên biệt cho công việc, tách biệt hoàn toàn với các ứng dụng nhắn tin giải trí cá nhân nhằm tránh tình trạng trôi thông tin.Chi tiết các tác vụ đã thực hiện:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tham gia thiết lập máy chủ làm việc chung (Đội Ngũ Sáng Tạo) với các kênh văn bản phân theo từng mục đích cụ thể: #thong-bao-chung, #thao-luan-noi-dung, #nop-san-pham, #dat-cau-hoi, #tai-nguyen cùng hệ thống kênh thoại (Voice Channels) phục vụ họp nhanh. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Chủ động tương tác hằng ngày trong kênh #thao-luan-noi-dung: báo cáo ngay khi hoàn thành phần sườn ý tưởng bài viết, thông báo điều hướng các thành viên sang kênh #nop-san-pham để kiểm tra và phản hồi tích cực trước các đề xuất phân chia đầu việc mới của nhóm. ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Sử dụng tính năng ghim tin nhắn (Pin) đối với các đường dẫn quan trọng (link Trello, link thư mục Google Drive) để bất kỳ thành viên nào cũng có thể truy cập nhanh trong 1 cú nhấp chuột.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "4-4.jpeg",
+        "label": "Ảnh 4 · Bài 04"
+      },
+      {
+        "text": "PHẦN 3: PHÂN TÍCH HIỆU QUẢ CỦA BỘ CÔNG CỤ ĐỐI VỚI CÔNG VIỆC CÁ NHÂN",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Việc áp dụng đồng bộ 04 công cụ nêu trên đã tạo ra sự thay đổi rõ rệt về phương pháp làm việc và hiệu suất cá nhân của tôi so với cách làm việc truyền thống (chỉ dùng nhóm chat đơn lẻ và gửi file đính kèm qua lại):",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "1. Bảng đối chiếu hiệu quả trước và sau khi sử dụng công cụ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "rows": [
+          [
+            "Tiêu chí đánh giá",
+            "Cách làm việc cũ (Rời rạc)",
+            "Áp dụng đồng bộ 04 công cụ"
+          ],
+          [
+            "Quản lý tiến độ & Thời gian",
+            "Dễ bỏ sót các đầu việc nhỏ do tin nhắn giao việc bị trôi; khó ước lượng tổng khối lượng việc còn tồn đọng.",
+            "Toàn bộ nhiệm vụ cá nhân được trực quan hóa trên Trello; chủ động phân bổ thời gian theo từng ngày và kiểm soát tốt hạn chót."
+          ],
+          [
+            "Biên tập & Đồng bộ dữ liệu",
+            "Phát sinh nhiều phiên bản tệp (Ban_nhap_1, Ban_sua_cuoi), tốn nhiều thời gian tổng hợp thủ công và dễ ghi đè nhầm.",
+            "Làm việc tập trung trên một bản Google Docs duy nhất; dễ dàng theo dõi từng thay đổi và khôi phục dữ liệu cũ khi cần thiết."
+          ],
+          [
+            "Lưu trữ & Truy xuất tài nguyên",
+            "Tệp tin và hình ảnh nằm rải rác trong lịch sử trò chuyện, mất nhiều thời gian tìm kiếm lại khi cần dùng.",
+            "Dữ liệu được phân loại khoa học theo cây thư mục trên Google Drive; thao tác tìm kiếm và chia sẻ chỉ mất vài giây."
+          ],
+          [
+            "Tính minh bạch & Trách nhiệm",
+            "Khó đo lường chính xác mức độ đóng góp của bản thân và từng thành viên trong nhóm.",
+            "Lịch sử chỉnh sửa (Google Docs), nhật ký thẻ (Trello) và thông tin chủ sở hữu (Drive) ghi nhận khách quan mọi thao tác."
+          ]
+        ]
+      },
+      {
+        "text": "2.Tác động tích cực đến kỹ năng làm việc cá nhân",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Nâng cao tính chủ động và kỷ luật tự giác: Nhờ danh sách kiểm tra (Checklist) trên Trello và thông báo nhắc hạn tự động, tôi hình thành được thói quen rà soát công việc đầu ngày và tổng kết tiến độ cuối ngày mà không cần trưởng nhóm phải nhắc nhở.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tiết kiệm thời gian xử lý hành chính: Thay vì mất 15–20 phút mỗi ngày để hỏi lại link tài liệu hoặc ghép nối các đoạn văn bản rời rạc từ nhiều người, toàn bộ thời gian của tôi được tập trung tối đa cho việc sáng tạo nội dung và nâng cao chất lượng chuyên môn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tăng cường khả năng phản biện và làm việc chéo: Tính năng đề xuất chỉnh sửa và bình luận trực tiếp trên văn bản giúp tôi đưa ra góc nhìn góp ý sắc bén, có căn cứ rõ ràng tại từng câu chữ mà vẫn giữ được sự tôn trọng đối với công sức của đồng đội.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 4: CÁC THÁCH THỨC KHI TƯƠNG TÁC NHÓM VÀ GIẢI PHÁP KHẮC PHỤC",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Trong quá trình triển khai thực tế 01 tuần, dù công cụ rất hiện đại nhưng yếu tố con người và thói quen làm việc vẫn phát sinh một số trở ngại nhất định. Dưới đây là 03 thách thức lớn nhất tôi đã gặp phải và cách bản thân chủ động giải quyết:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thách thức 1: Tình trạng phân mảnh thông tin do thói quen dùng ứng dụng ngoài",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mô tả vấn đề: Trong 02 ngày đầu tiên, một số thành viên trong nhóm vẫn giữ thói quen nhắn tin trao đổi công việc phát sinh hoặc gửi trực tiếp ảnh chụp màn hình, tệp nháp qua ứng dụng chat cá nhân (Messenger/Zalo) thay vì cập nhật lên Discord và Google Drive. Điều này khiến bảng tiến độ Trello không phản ánh đúng thực tế và thông tin bị phân tán ở nhiều nơi.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Cách giải quyết của cá nhân: Tôi không phê bình gay gắt mà chủ động đóng vai trò là người \"gom dữ liệu\". Mỗi khi có yêu cầu mới phát sinh từ tin nhắn bên ngoài, tôi tự tay tạo một thẻ công việc tương ứng trên Trello, gắn tên thành viên phụ trách, tải tệp đính kèm lên đúng thư mục Google Drive rồi gửi đường dẫn trực tiếp vào kênh #thong-bao-chung trên Discord. Sau 2 ngày làm mẫu liên tục, cả nhóm nhận thấy sự tiện lợi và tự giác chuyển hoàn toàn sang tương tác trên không gian chung.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thách thức 2: Hiểu lầm sắc thái góp ý và chậm phản hồi khi giao tiếp bất đồng bộ",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mô tả vấn đề: Khi sử dụng tính năng bình luận (Comment) trên Google Docs, ngôn ngữ viết ngắn gọn đôi khi khiến người nhận hiểu nhầm là đang bị phê phán, hoặc có những bình luận phải chờ 3–4 tiếng mới nhận được phản hồi do thành viên không trực tuyến cùng lúc, làm chậm tiến độ của các khâu nối tiếp.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Cách giải quyết của cá nhân: Tôi đề xuất và áp dụng quy tắc \"3 lượt phản hồi\": đối với các chỉnh sửa nhỏ về câu từ, tôi sử dụng chế độ Suggesting kèm lời giải thích ngắn gọn, mang tính xây dựng; nhưng nếu một vấn đề thảo luận qua bình luận kéo dài quá 3 lượt mà chưa thể chốt phương án, tôi chủ động nhắn tin mời thành viên liên quan vào kênh thoại (Voice Channel) trên Discord để trao đổi trực tiếp trong 5–10 phút. Sau khi thống nhất bằng lời nói, tôi ghi chú lại kết luận cuối cùng vào khung bình luận và bấm Resolve (Đã giải quyết) để lưu vết.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thách thức 3: Lộn xộn trong khâu đặt tên tệp và lưu trữ tài nguyên ban đầu",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mô tả vấn đề: Ở giai đoạn giữa tuần, khi khối lượng hình ảnh và bản thảo tăng nhanh, một số thành viên tải tệp lên Google Drive với tên mặc định từ thiết bị (Untitled document, Screenshot_2026..., image1.png) và để tràn lan ở thư mục gốc mà không phân loại vào các thư mục con, gây khó khăn cho việc kiểm tra và tổng hợp báo cáo.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Cách giải quyết của cá nhân: Tôi đã dành 15 phút để rà soát, đổi tên lại toàn bộ các tệp tin.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 5: KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Qua 01 tuần trực tiếp thiết lập và vận hành bộ 04 công cụ hợp tác trực tuyến trong dự án nhóm, tôi nhận thấy rằng công nghệ chỉ thực sự phát huy tối đa sức mạnh khi đi kèm với tư duy hệ thống hóa và kỷ luật giao tiếp của từng cá nhân.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Trải nghiệm thực tế này đã giúp tôi rút ra ba bài học quan trọng cho bản thân:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Thiết lập chuẩn mực ngay từ đầu: Việc thống nhất quy tắc đặt tên tệp, cấu trúc thư mục và luồng cập nhật trạng thái ngay trong ngày đầu tiên sẽ giúp tiết kiệm rất nhiều công sức dọn dẹp dữ liệu về sau.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Đúng công cụ cho đúng mục đích: Không dùng công cụ chat để lưu trữ tệp dài hạn, và không dùng công cụ soạn thảo để tranh luận kéo dài – mỗi nền tảng cần được sử dụng đúng thế mạnh cốt lõi của nó.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Sự chủ động của cá nhân tạo nên hiệu ứng lan tỏa: Trong môi trường làm việc số, thay vì chờ đợi người khác thay đổi, việc bản thân chủ động làm mẫu, cập nhật minh bạch và hỗ trợ sắp xếp tài nguyên chung chính là cách hiệu quả nhất để thúc đẩy tinh thần hợp tác của cả tập thể.",
+        "marker": "",
+        "heading": false
+      }
+    ]
+  },
+  {
+    "slug": "sang-tao",
+    "id": 5,
+    "number": "05",
+    "title": "I:TỔNG QUAN DỰ ÁN & QUY TRÌNH THỰC HIỆN.",
+    "blocks": [
+      {
+        "text": "I:TỔNG QUAN DỰ ÁN & QUY TRÌNH THỰC HIỆN.",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1. Mục tiêu và đối tượng của dự án",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Mục tiêu: Chuyển hóa các quy định mang tính học thuật khô khan của Bộ luật Dân sự 2015 (từ Điều 309 đến Điều 350) thành một ấn phẩm trực quan, cô đọng, giúp người xem nắm bắt nhanh bản chất pháp lý và điểm khác biệt cốt lõi giữa ba biện pháp bảo đảm thường gặp: Cầm cố, Thế chấp và Cầm giữ tài sản.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Đối tượng hướng đến: Sinh viên chuyên ngành Luật, người học môn Pháp luật đại cương và người dân có nhu cầu tìm hiểu kiến thức pháp lý cơ bản khi tham gia giao dịch dân sự.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2. Sơ đồ quy trình phối hợp Người – AI (Workflow)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Quá trình sáng tạo được chia thành 4 bước tuần tự, trong đó con người đóng vai trò định hướng và kiểm duyệt cuối cùng:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Bước 1 (Con người): Xác định chủ đề, cấu trúc 4 tiêu chí so sánh (Căn cứ phát sinh, Giao tài sản, Quyền xử lý tài sản, Hiệu lực đối kháng) và thiết lập hệ thống màu sắc nhận diện.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Bước 2 (AI Văn bản): Sử dụng Google Gemini và ChatGPT để tóm tắt điều luật, viết tiêu đề thu hút và đối chiếu độ chuẩn xác của ngôn từ.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Bước 3 (AI Hình ảnh): Sử dụng DALL-E 3 (qua Bing Image Creator) để tạo 3 hình minh họa vector đồng bộ cho 3 tình huống pháp lý điển hình.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Bước 4 (AI Thiết kế + Con người): Sử dụng Canva AI để gợi ý bố cục, tách nền hình ảnh; sau đó trực tiếp chỉnh sửa font chữ, căn chỉnh khoảng cách, bổ sung sơ đồ mũi tên và rà soát pháp lý để xuất bản phẩm hoàn chỉnh.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "II. NHẬT KÝ QUÁ TRÌNH SỬ DỤNG AI & SO SÁNH CÔNG CỤ",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1. Giai đoạn 1: Tạo nội dung văn bản (Google Gemini vs. ChatGPT)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "a. Câu lệnh (Prompt) đã sử dụng",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Prompt: \"Đóng vai giảng viên Luật Dân sự Việt Nam, hãy tóm tắt sự khác biệt cốt lõi giữa Cầm cố tài sản, Thế chấp tài sản và Cầm giữ tài sản theo Bộ luật Dân sự 2015. Trình bày dưới dạng bảng so sánh theo 4 tiêu chí: (1) Căn cứ phát sinh, (2) Việc giao tài sản, (3) Quyền xử lý tài sản, (4) Ví dụ thực tế. Yêu cầu ngôn ngữ cực kỳ ngắn gọn, dưới 150 từ để đưa vào Infographic.\"",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "5-1.png",
+        "label": "Ảnh 1 · Bài 05"
+      },
+      {
+        "text": "b. So sánh kết quả từ hai công cụ AI",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "rows": [
+          [
+            "Tiêu chí đánh giá",
+            "Kết quả từ Google Gemini",
+            "Kết quả từ ChatGPT"
+          ],
+          [
+            "Độ chính xác pháp lý",
+            "Trích dẫn đúng tinh thần BLDS 2015, phân biệt rõ cầm giữ là biện pháp phát sinh theo luật định từ hợp đồng song vụ và không có quyền tự xử lý tài sản.",
+            "Nêu đúng đặc điểm cầm cố và thế chấp, nhưng ở phần cầm giữ lại viết chung chung là \"được giữ tài sản để trừ nợ\", dễ gây hiểu nhầm sang quyền bán tài sản."
+          ],
+          [
+            "Độ cô đọng (Format)",
+            "Bám sát giới hạn dưới 150 từ, chia gạch đầu dòng rõ ràng, dùng từ khóa ngắn gọn phù hợp dàn trang.",
+            "Diễn giải câu văn dài, mượt mà theo kiểu văn nói nhưng vượt quá số từ yêu cầu (khoảng 220 từ), phải cắt bớt nhiều khi đưa lên ảnh."
+          ]
+        ]
+      },
+      {
+        "text": "c.Cách chỉnh sửa và tích hợp của cá nhân",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Lựa chọn: Chọn kết quả của Google Gemini làm khung nội dung chính vì độ chuẩn xác về thuật ngữ pháp lý và cấu trúc gọn gàng.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Biên tập thủ công: Thay thế các cụm từ hàn lâm bằng ngôn ngữ trực quan hơn cho Infographic (ví dụ: sửa \"chuyển giao quyền chiếm hữu trực tiếp\" thành \"Bắt buộc giao tài sản\" đối với cầm cố; \"Không giao tài sản (chỉ giao giấy tờ)\" đối với thế chấp; và bổ sung số hiệu điều luật Điều 309, Điều 317, Điều 346 BLDS 2015 để tăng tính học thuật)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2. Giai đoạn 2: Tạo hình ảnh minh họa (DALL-E 3)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "a. Quá trình thử nghiệm và tối ưu Prompt",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Lần thử 1 (Prompt thô): \"Vẽ minh họa người mang xe máy đi cầm cố, người thế chấp sổ đỏ ngân hàng và thợ sửa xe giữ xe khách hàng không trả tiền, phong cách hoạt hình.\"",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "==>Kết quả: AI tạo ra một bức ảnh ghép lộn xộn cả 3 cảnh vào một khung hình, xuất hiện nhiều ký tự chữ bị lỗi biến dạng và nét vẽ thiếu đồng nhất.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Lần thử 2 (Prompt tối ưu theo cấu trúc chuẩn): Tách riêng từng đối tượng thành 3 prompt độc lập với từ khóa khóa phong cách (Style lock):",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Prompt ảnh 1 (Cầm cố): \"Flat vector illustration, minimalist modern editorial style, navy blue and warm amber palette, a person handing over a car key and watch to a pawnbroker across a counter, isolated on clean solid white background, no text, no watermark --ar 1:1\" ",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Prompt ảnh 2 (Thế chấp): \"Flat vector illustration, minimalist modern editorial style, navy blue and warm amber palette, a homeowner signing a bank loan contract while keeping their house, isolated on clean solid white background, no text --ar 1:1\" ",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Prompt ảnh 3 (Cầm giữ): \"Flat vector illustration, minimalist modern editorial style, navy blue and warm amber palette, a mechanic holding a wrench next to a repaired motorbike waiting for payment, isolated on clean solid white background, no text --ar 1:1\"",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "file": "5-2.png",
+        "label": "Ảnh 2 · Bài 05"
+      },
+      {
+        "text": "b. Cách chỉnh sửa và tích hợp của cá nhân",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Sàng lọc: Mỗi prompt tạo ra 4 phương án; loại bỏ các ảnh có chi tiết thừa (như bàn tay bị 6 ngón hoặc biểu tượng đồng tiền sai hình dạng) và chọn 3 hình có tỷ lệ nhân vật tương đồng nhất.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Xử lý hậu kỳ: Đưa 3 hình vào Canva, dùng công cụ tách nền để loại bỏ hoàn toàn nền trắng, giúp nhân vật hòa nhập tự nhiên vào các khối màu của Infographic.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3. Giai đoạn 3: Thiết kế bố cục & Hoàn thiện (Canva AI)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "a. Các tính năng AI đã sử dụng trên Canva",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Magic Design (Thiết kế kỳ diệu): Nhập tiêu đề dự án và chọn định dạng Infographic để AI gợi ý 5 mẫu bố cục phân chia 3 cột.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Background Remover (Xóa nền tự động): Tách nền cho 3 hình minh họa từ DALL-E 3 chỉ với 1 cú nhấp chuột.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Magic Write: Dùng để viết lại đoạn văn mở đầu (Lead) sao cho súc tích trong đúng 2 dòng.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "file": "5-3.jpeg",
+        "label": "Ảnh 3 · Bài 05"
+      },
+      {
+        "file": "5-4.jpeg",
+        "label": "Ảnh 4 · Bài 05"
+      },
+      {
+        "text": "b. Đóng góp sáng tạo cá nhân qua các phiên bản trung gian",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Phiên bản trung gian 1 (Bản nháp thô từ Canva AI): Bố cục 3 cột do Magic Design tạo ra gặp lỗi font chữ tiếng Việt (một số dấu thanh bị lệch), kích thước chữ giữa các cột không đồng đều và màu sắc quá rực rỡ, thiếu tính trang trọng của chủ đề pháp luật.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Phiên bản trung gian 2 (Tích hợp nội dung và hình ảnh): Đưa toàn bộ bảng so sánh đã biên tập từ Gemini và 3 hình minh họa đã tách nền vào khung; đổi toàn bộ hệ thống font sang bộ font hỗ trợ tiếng Việt chuẩn (Montserrat cho tiêu đề và Be Vietnam Pro cho nội dung).",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Phiên bản hoàn thiện cuối cùng (Final): Tự thiết kế thêm thanh tiêu đề phụ chứa căn cứ pháp lý (BLDS 2015), vẽ bổ sung các biểu tượng (icon) dấu tích xanh/dấu chéo đỏ để tăng khả năng quét mắt nhanh, cân chỉnh lại khoảng trắng (White space) và tỷ lệ tương phản màu (Xanh navy – Vàng hổ phách – Trắng kem).",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "file": "5-5.jpeg",
+        "label": "Ảnh 5 · Bài 05"
+      },
+      {
+        "text": "III. SO SÁNH HIỆU QUẢ CÁC CÔNG CỤ AI ĐÃ SỬ DỤNG",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Để lựa chọn quy trình tối ưu nhất, dự án đã thực hiện đánh giá đối chiếu hiệu quả thực tế giữa 3 nhóm công cụ AI tạo sinh trên 4 tiêu chí định lượng và định tính:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "rows": [
+          [
+            "Tiêu chí so sánh",
+            "AI Văn bản (Google Gemini vs. ChatGPT)",
+            "AI Hình ảnh (DALL-E 3)",
+            "AI Thiết kế (Canva AI)"
+          ],
+          [
+            "Tốc độ xử lý",
+            "Rất nhanh (3–5 giây): Tóm tắt 40+ điều luật thành bảng dưới 150 từ ngay lập tức.",
+            "Trung bình (15–20 giây/lượt): Phải tạo lại 2–3 lượt để lọc ảnh không lỗi chi tiết.",
+            "Nhanh (5–10 giây): Gợi ý 5–8 mẫu bố cục và xóa nền chỉ bằng 1 cú nhấp chuột."
+          ],
+          [
+            "Độ chính xác / Chất lượng đầu ra",
+            "Gemini đạt ~90% độ chuẩn xác pháp lý; ChatGPT đạt ~75% (dễ diễn giải sai thuật ngữ chuyên ngành).",
+            "Đạt ~80%: Màu sắc và phong cách Flat Vector rất đẹp, đồng nhất, nhưng kém khi vẽ vật thể nhỏ (ngón tay, văn bản).",
+            "Đạt ~60% (bản nháp): Bố cục hợp lý nhưng lỗi font tiếng Việt 100% ở các mẫu sinh tự động."
+          ],
+          [
+            "Điểm mạnh nổi bật",
+            "Tư duy logic, khả năng phân loại tiêu chí và cô đọng thông tin xuất sắc.",
+            "Khả năng tuân thủ bảng màu (Color palette) và tạo hình minh họa độc bản không bản quyền.",
+            "Tích hợp hệ sinh thái kéo – thả tiện lợi, công cụ xóa nền AI hoạt động mượt mà."
+          ],
+          [
+            "Mức độ can thiệp của con người",
+            "~30%: Hiệu đính thuật ngữ luật học và bổ sung số điều luật.",
+            "~40%: Viết lại prompt khóa phong cách, lọc ảnh lỗi và cắt ghép bối cảnh.",
+            "~70%: Sửa toàn bộ font chữ tiếng Việt, căn chỉnh khoảng cách và phối lại màu sắc."
+          ]
+        ]
+      },
+      {
+        "text": "IV:PHÂN TÍCH VAI TRÒ CỦA AI TRONG QUÁ TRÌNH SÁNG TẠO",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1. Đánh giá điểm mạnh và hạn chế của AI",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Những phần AI làm tốt:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "+)       Tăng tốc độ tổng hợp và cấu trúc hóa dữ liệu: Gemini chỉ mất vài giây để chắt lọc nội dung của hơn 40 điều luật thành một bảng so sánh mạch lạc, tiết kiệm khoảng 70% thời gian đọc và tóm tắt tài liệu thô.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "+)        Xóa bỏ rào cản kỹ năng vẽ minh họa: DALL-E 3 giúp người không biết vẽ đồ họa vẫn có được bộ hình minh họa đồng nhất về màu sắc và phong cách chỉ bằng cách mô tả bằng câu lệnh.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "+)        Hỗ trợ xử lý hậu kỳ nhanh: Các tính năng tách nền và gợi ý bố cục của Canva AI giúp rút ngắn đáng kể các thao tác kỹ thuật thủ công.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Những phần AI còn hạn chế:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "+)       Rủi ro \"ảo giác\" và thiếu chính xác chuyên môn sâu: Như đã thấy ở ChatGPT, AI có thể diễn giải sai bản chất pháp lý của biện pháp cầm giữ nếu người dùng không có kiến thức nền để kiểm chứng.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "+)      Hạn chế trong việc biểu đạt khái niệm trừu tượng bằng hình ảnh: AI tạo ảnh dễ vẽ các vật thể hữu hình (chiếc xe, ngôi nhà, chiếc cờ lê), nhưng không thể tự hiểu và diễn đạt sự khác biệt vô hình giữa \"quyền chiếm hữu\" và \"quyền sở hữu\" nếu không có sự mô tả bối cảnh cụ thể từ con người.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "+)      Lỗi hiển thị tiếng Việt: Cả AI tạo ảnh lẫn các mẫu chữ gợi ý ban đầu của Canva AI đều thường xuyên gặp lỗi font hoặc sai dấu tiếng Việt, bắt buộc con người phải can thiệp chỉnh sửa.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2. Sự thay đổi trong quy trình sáng tạo cá nhân",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Việc ứng dụng AI đã làm thay đổi căn bản tư duy và quy trình làm việc của tôi:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Chuyển dịch vai trò từ \"Người thực thi thủ công\" sang \"Người điều phối và biên tập\" (Creative Director & Editor): Thay vì dành 80% thời gian để tự gõ chữ, tự vẽ hình và căn chỉnh từng khung hình từ trang giấy trắng, tôi chuyển sang tập trung vào tư duy hệ thống, kỹ năng đặt câu lệnh (Prompt Engineering), thẩm định tính chính xác của kiến thức và kiểm soát thẩm mỹ tổng thể.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Tư duy lặp (Iterative Mindset): Quy trình không còn là làm một mạch từ đầu đến cuối mà là một vòng lặp liên tục:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3. Các vấn đề đạo đức cần cân nhắc",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tính trung thực và minh bạch học thuật: Việc sử dụng AI trong học tập và sáng tạo cần được công khai minh bạch (nêu rõ công cụ đã dùng và phạm vi hỗ trợ) thay vì sao chép nguyên văn sản phẩm của AI rồi nhận là công sức hoàn toàn của cá nhân.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Trách nhiệm giải trình đối với thông tin chuyên môn: Đặc biệt trong lĩnh vực pháp luật, một sai sót nhỏ về điều luật có thể gây hậu quả nghiêm trọng cho người đọc. AI chỉ là công cụ hỗ trợ; con người là chủ thể chịu trách nhiệm cuối cùng về tính chính xác và độ tin cậy của nội dung xuất bản.",
+        "marker": "•",
+        "heading": false
+      },
+      {
+        "text": "Vấn đề bản quyền và quyền sở hữu trí tuệ: Các mô hình AI tạo hình ảnh được huấn luyện từ kho dữ liệu khổng lồ trên internet, tiềm ẩn nguy cơ trùng lặp phong cách với các họa sĩ gốc. Đồng thời, theo pháp luật sở hữu trí tuệ hiện hành, sản phẩm do AI tự động tạo ra hoàn toàn (không có sự sáng tạo trực tiếp của con người) không được bảo hộ quyền tác giả; do đó, sự can thiệp, sắp xếp và biên tập sáng tạo của con người đóng vai trò quyết định để tạo nên giá trị pháp lý và nghệ thuật riêng biệt cho tác phẩm.",
+        "marker": "•",
+        "heading": false
+      }
+    ]
+  },
+  {
+    "slug": "liem-chinh",
+    "id": 6,
+    "number": "06",
+    "title": "PHẦN 1: NGHIÊN CỨU CHÍNH SÁCH SỬ DỤNG AI TẠI TRƯỜNG ĐẠI HỌC",
+    "blocks": [
+      {
+        "text": "BÁO CÁO CÁ NHÂN",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "PHẦN 1: NGHIÊN CỨU CHÍNH SÁCH SỬ DỤNG AI TẠI TRƯỜNG ĐẠI HỌC",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "1.1. Khung pháp lý và quy định chung của Đại học Quốc gia Hà Nội (ĐHQGHN)",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Là một trường đại học thành viên của Đại học Quốc gia Hà Nội, Trường Đại học Luật (VNU-UL) áp dụng nghiêm ngặt Quy chế đào tạo đại học của ĐHQGHN cùng các quy định về Liêm chính học thuật (Academic Integrity) và kiểm soát đạo văn (thông qua các hệ thống rà soát trùng lặp như Turnitin/DoIT).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Trong bối cảnh chuyển đổi số giáo dục đại học tại Việt Nam và thực hiện các định hướng của ĐHQGHN về ứng dụng trí tuệ nhân tạo trong giảng dạy – nghiên cứu, VNU-UL tiếp cận AI tạo sinh (Generative AI) không theo hướng cấm đoán cực đoan, mà theo hướng kiểm soát chặt chẽ tính trung thực khoa học và đề cao trách nhiệm pháp lý của người học.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "1.2. Các trụ cột chính trong chính sách tiếp cận AI trong học thuật",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Thay vì cấm đoán tuyệt đối, chính sách của nhà trường tiếp cận theo hướng quản trị rủi ro và khuyến khích sử dụng có trách nhiệm, dựa trên 4 nguyên tắc cốt lõi:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Nguyên tắc công cụ hỗ trợ, không thay thế tư duy: Sinh viên được phép sử dụng AI (như Gemini, ChatGPT, Claude, NotebookLM) để tìm kiếm ý tưởng, tóm tắt tài liệu tham khảo, kiểm tra ngữ pháp hoặc hỗ trợ lập trình/xử lý dữ liệu. Tuy nhiên, AI không được phép viết thay toàn bộ bài tiểu luận, khóa luận hay làm thay bài kiểm tra.",
+        "marker": "i.",
+        "heading": false
+      },
+      {
+        "text": "Nguyên tắc minh bạch và khai báo (Disclosure): Mọi sản phẩm học thuật có sự tham gia của AI đều phải được ghi chú rõ ràng ở phần Phương pháp nghiên cứu, Phụ lục hoặc Chú thích cuối trang (nêu rõ tên công cụ, phiên bản, mục đích sử dụng và câu lệnh chính).",
+        "marker": "ii.",
+        "heading": false
+      },
+      {
+        "text": "Nguyên tắc trách nhiệm giải trình (Accountability): Sinh viên là người chịu trách nhiệm cuối cùng về tính chính xác, tính pháp lý và độ tin cậy của mọi thông tin nộp cho giảng viên. Lỗi \"ảo giác AI\" (AI Hallucination — tự bịa đặt số liệu hoặc điều luật) không được chấp nhận là lý do miễn trừ trách nhiệm.",
+        "marker": "iii.",
+        "heading": false
+      },
+      {
+        "text": "Bảo mật dữ liệu và quyền riêng tư: Nghiêm cấm tải lên các nền tảng AI công cộng những tài liệu nội bộ của trường, đề thi chưa công bố, dữ liệu cá nhân của đối tượng khảo sát hoặc tài liệu nghiên cứu chưa xuất bản.",
+        "marker": "iv.",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 2: QUÁ TRÌNH THỰC HIỆN NHIỆM VỤ HỌC TẬP VỚI SỰ HỖ TRỢ CỦA AI",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Nhiệm vụ được chọn: Tổng hợp và so sánh các biện pháp bảo đảm thực hiện nghĩa vụ (Cầm cố, Thế chấp, Cầm giữ tài sản) theo Bộ luật Dân sự Việt Nam năm 2015 để chuẩn bị tài liệu thuyết trình nhóm.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Công cụ sử dụng: Google Gemini (hỗ trợ hệ thống hóa kiến thức và cấu trúc bảng so sánh).",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "2.1 Nhật ký câu lệnh và đầu ra AI",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "rows": [
+          [
+            "Lần thử",
+            "Prompt (Câu lệnh đã nhập)",
+            "Tóm tắt đầu ra của AI (Raw Output)"
+          ],
+          [
+            "Prompt 1 (Khởi tạo)",
+            "\"Hãy so sánh cầm cố, thế chấp và cầm giữ tài sản theo Bộ luật Dân sự 2015 của Việt Nam.\"",
+            "AI đưa ra một đoạn văn dài liệt kê định nghĩa chung chung của 3 khái niệm, thiếu căn cứ điều luật cụ thể và không có cấu trúc bảng nên khó đưa vào slide thuyết trình."
+          ],
+          [
+            "Prompt 2 (Tối ưu hóa)",
+            "\"Đóng vai trợ giảng Luật Dân sự. Hãy lập bảng so sánh 3 biện pháp: Cầm cố tài sản, Thế chấp tài sản và Cầm giữ tài sản theo đúng Bộ luật Dân sự 2015. Các tiêu chí gồm: Căn cứ pháp lý (số điều), Bản chất/Chuyển giao tài sản, Thời điểm phát sinh hiệu lực, và Đối tượng áp dụng. Trình bày ngắn gọn, súc tích.\"",
+            "AI xuất ra bảng so sánh 4 cột, trích dẫn đúng Điều 309 (Cầm cố), Điều 317 (Thế chấp), Điều 346 (Cầm giữ); phân biệt rõ việc chuyển giao vật chất (cầm cố có chuyển giao, thế chấp không chuyển giao, cầm giữ phát sinh từ hợp đồng song vụ)."
+          ]
+        ]
+      },
+      {
+        "text": "2.2. Quá trình đánh giá, kiểm chứng và chỉnh sửa của người học",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Sau khi nhận đầu ra từ Prompt 2, tôi thực hiện quy trình thẩm định 3 bước trước khi tích hợp vào bài thuyết trình:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Kiểm chứng nguồn luật gốc (Fact-checking): Đối chiếu trực tiếp từng điều luật AI nêu với văn bản hợp nhất Bộ luật Dân sự số 91/2015/QH13. Phát hiện AI trích dẫn đúng số điều (309, 317, 346) nhưng ở phần Thời điểm có hiệu lực đối kháng với người thứ ba, AI gộp chung với Thời điểm phát sinh hiệu lực của hợp đồng.",
+        "marker": "1)",
+        "heading": false
+      },
+      {
+        "text": "Chỉnh sửa chuyên môn: Tách bạch rõ hai khái niệm pháp lý mà AI làm mờ: hiệu lực giữa các bên (theo Điều 310, 319) và hiệu lực đối kháng với người thứ ba (theo Điều 297 — phát sinh khi đăng ký biện pháp bảo đảm hoặc bên nhận bảo đảm nắm giữ tài sản).",
+        "marker": "2)",
+        "heading": false
+      },
+      {
+        "text": "Bổ sung ví dụ thực tiễn: Tự bổ sung ví dụ minh họa thực tế (cầm cố xe máy tại tiệm cầm đồ, thế chấp quyền sử dụng đất tại ngân hàng, garage ô tô cầm giữ xe khi khách chưa thanh toán phí sửa chữa) để bài thuyết trình sinh động và mang dấu ấn tư duy cá nhân.",
+        "marker": "3)",
+        "heading": false
+      },
+      {
+        "text": "2.3. Mẫu trích dẫn minh bạch việc sử dụng AI trong bài nộp",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Tuyên bố sử dụng công cụ AI: Trong quá trình chuẩn bị tài liệu này, tác giả đã sử dụng công cụ Google Gemini (truy cập ngày 11/12/2026) để hỗ trợ phác thảo khung tiêu chí và tổng hợp sơ bộ bảng so sánh các Điều 309, 317 và 346 Bộ luật Dân sự 2015. Toàn bộ nội dung pháp lý đã được tác giả đối chiếu trực tiếp với văn bản luật gốc, hiệu chỉnh các thuật ngữ về hiệu lực đối kháng và tự biên soạn ví dụ thực tiễn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 3: PHÂN TÍCH CÁC VẤN ĐỀ ĐẠO ĐỨC KHI SỬ DỤNG AI TRONG HỌC THUẬT",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "3.1. Ranh giới giữa hỗ trợ hợp lý và gian lận học thuật",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Ranh giới đạo đức nằm ở mức độ tự chủ trí tuệ (Intellectual Agency) của người học:",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "Hỗ trợ hợp lý: Sử dụng AI như một \"gia sư phản biện\" hoặc \"trợ lý kỹ thuật\" (gợi mở góc nhìn, kiểm tra lỗi diễn đạt, tóm tắt tài liệu dài, chuyển đổi định dạng dữ liệu). Người học vẫn là người đặt câu hỏi, thẩm định thông tin và tự viết lập luận.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Gian lận học thuật (Đạo văn AI): Sao chép nguyên văn câu trả lời của AI vào bài làm mà không chỉnh sửa, không kiểm chứng và không khai báo nguồn; hoặc dùng AI để né tránh quá trình đọc hiểu và tư duy giải quyết vấn đề. Hành vi này vi phạm trực tiếp giá trị trung thực trong giáo dục, tương đương với việc thuê người khác làm bài hộ.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3.2. Vấn đề quyền sở hữu trí tuệ (SHTT) và trích dẫn",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Khoảng trống pháp lý về tác giả: Theo pháp luật SHTT hiện hành tại Việt Nam và đa số các quốc gia, quyền tác giả chỉ bảo hộ tác phẩm do con người trực tiếp sáng tạo. Nội dung thuần túy do AI tạo ra không được coi là đối tượng bảo hộ quyền tác giả của sinh viên.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Nguy cơ xâm phạm bản quyền gián tiếp: Các mô hình ngôn ngữ lớn được huấn luyện trên kho dữ liệu khổng lồ có thể vô tình tái tạo lại câu chữ hoặc cấu trúc lập luận từ các công trình nghiên cứu có bản quyền mà không dẫn nguồn gốc. Nếu sinh viên tin tưởng tuyệt đối vào AI mà không truy tìm nguồn sơ cấp (Primary Sources), sinh viên có thể vướng vào lỗi đạo văn vô ý hoặc trích dẫn sai nguồn.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "3.3. Tác động đến quá trình học tập và phát triển kỹ năng",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Mặt tích cực: Giúp cá nhân hóa tốc độ học tập, vượt qua rào cản ngôn ngữ khi tiếp cận tài liệu học thuật quốc tế và tiết kiệm thời gian cho các tác vụ lặp lại.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "-Nguy cơ thui chột kỹ năng (Cognitive Atrophy): Việc lạm dụng AI quá sớm sẽ làm suy giảm các năng lực cốt lõi của sinh viên đại học như: kỹ năng đọc sâu (deep reading), tư duy phản biện, khả năng tổng hợp thông tin rời rạc và kỹ năng viết lập luận chặt chẽ. Đặc biệt với các ngành đòi hỏi sự chuẩn xác cao như Luật, Kỹ thuật hay Y khoa, thói quen ỷ lại vào AI có thể tạo ra những cử nhân thiếu năng lực hành nghề thực chất.",
+        "marker": "",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 4: BỘ NGUYÊN TẮC CÁ NHÂN VỀ SỬ DỤNG AI CÓ TRÁCH NHIỆM (6 NGUYÊN TẮC)",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "text": "Tư duy trước, câu lệnh sau: Luôn tự phác thảo dàn ý và xác định mục tiêu học tập của bản thân trước khi mở công cụ AI; không bao giờ bắt đầu bài làm bằng một trang giấy trắng giao phó cho AI.",
+        "marker": "1.",
+        "heading": false
+      },
+      {
+        "text": "Không tin tưởng mù quáng (Zero-Trust Verification): Xem mọi đầu ra của AI là bản nháp giả định; luôn đối chiếu ít nhất 100% các trích dẫn luật, số liệu thống kê và khái niệm chuyên ngành với giáo trình hoặc nguồn hàn lâm chính thống.",
+        "marker": "2.",
+        "heading": false
+      },
+      {
+        "text": "Giữ quyền biên tập cuối cùng: Không sao chép - dán (copy-paste) nguyên văn; mọi câu chữ đưa vào sản phẩm học thuật phải được viết lại theo văn phong, lập luận và sự thấu hiểu của chính mình.",
+        "marker": "3.",
+        "heading": false
+      },
+      {
+        "text": "Minh bạch tuyệt đối: Luôn khai báo rõ công cụ AI đã dùng, mục đích sử dụng và lưu trữ nhật ký prompt như một phần của hồ sơ học tập.",
+        "marker": "4.",
+        "heading": false
+      },
+      {
+        "text": "Bảo vệ dữ liệu và bản quyền: Tuyệt đối không đưa đề thi, tài liệu nội bộ của nhà trường, dữ liệu cá nhân hay bài nghiên cứu chưa công bố của người khác vào các công cụ AI mở.",
+        "marker": "5.",
+        "heading": false
+      },
+      {
+        "text": "Dùng AI để mở rộng năng lực, không thay thế nỗ lực: Chỉ sử dụng AI cho các khâu hỗ trợ (gợi ý phản biện, kiểm tra lỗi, trực quan hóa ý tưởng) và kiên quyết nói không với AI trong các bài kiểm tra đánh giá năng lực cá nhân.",
+        "marker": "6.",
+        "heading": false
+      },
+      {
+        "text": "PHẦN 5: NỘI DUNG INFOGRAPHIC MINH HỌA",
+        "marker": "",
+        "heading": true
+      },
+      {
+        "file": "6-1.jpeg",
+        "label": "Ảnh 1 · Bài 06"
+      }
+    ]
+  }
+]
